@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — Travila</title>
+
+    <!--******************************* bootstrap css ******************************-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+
+    <!--*************************** style css ***********************************-->
+    <link rel="stylesheet" href="./accets/css/style.css">
+    <link rel="stylesheet" href="./accets/css/recponcive.css">
+
+    <!--******************************* google icon css ******************************-->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+        <!--******************************* animation css ******************************-->
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+<body>
+
+    
+    <!--*********************************************** header section*****************************************-->
+    <header id="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="./index.html"><img src="./accets/media/svg/nav-logo.svg" alt="Travila" class="img-fluid"></a>
+                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="material-symbols-outlined sopen">menu</span><span class="material-symbols-outlined sclose">close</span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="./index.html" data-i18n="nav_home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./about.html" data-i18n="nav_about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./destinations.html">Destinations</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./tours.html" data-i18n="nav_tours">Tours</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./blog.html" data-i18n="nav_blog">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="./contact.html" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center nav-actions">
+                        <div class="dropdown">
+                            <a class="btn dropdown-toggle d-flex align-items-center gap-1" href="#" role="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                <span class="material-symbols-outlined">language</span><span class="lang-label">EN</span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="EN">English (EN)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="HI">हिन्दी (HI)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="ES">Español (ES)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="FR">Français (FR)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="DE">Deutsch (DE)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="JA">日本語 (JA)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="AR">العربية (AR)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="PT">Português (PT)</a></li>
+                            </ul>
+                        </div>
+                        <div class="dropdown">
+                            <a class="btn dropdown-toggle d-flex align-items-center gap-1" href="#" role="button" id="currencyDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                <span class="currency-label">USD</span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="currencyDropdown">
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="USD">USD ($)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="EUR">EUR (€)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="GBP">GBP (£)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="INR">INR (₹)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="JPY">JPY (¥)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="AED">AED (د.إ)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="CAD">CAD (C$)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="AUD">AUD (A$)</a></li>
+                            </ul>
+                        </div>
+                        <a href="./booking.html" class="nav-book-btn">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!--*********************************************** hero section *****************************************-->
+    <section id="hero_section1" class="overflow-hidden">
+        <div class="container">
+            <div class="hero1 d-flex justify-content-center align-items-end pb-5" data-aos="fade-down">
+                <div class="center-side text-center">
+                    <h1 class="mb-3 mb-sm-4">Contact</h1>
+                    <p class="mb-4 mb-sm-5">Have questions about custom itineraries, group bookings, or flight deals? Our travel specialists are here to help you plan every detail of your next journey.</p>
+                    <a href="./index.html#tips_guides_section" class="btn a-btn">Read Travel Guides</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--*********************************************** contact section *****************************************-->
+    <section id="contact_section" class="overflow-hidden">
+        <div class="container">
+            <div class="contact">
+                <div class="row g-3">
+                    <div class="col-lg-6">
+                        <div class="contact-img h-100" data-aos="fade-right">
+                            <img src="./accets/media/image/contact3.png" alt="contact" class="img-fluid h-100">
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="contact-details h-100 px-sm-4" data-aos="fade-left">
+                            <div class="title-section" data-aos="fade-down" data-aos-duration="1000">
+                                <h2 class="mb-2">Feel free to get in touch</h2>
+                                <p>Share your travel dates, preferred destinations, or any questions below and our concierge team will reply within 24 hours.</p>
+                            </div>
+                            <div class="info">
+                                <form id="contactForm" class="row g-3">
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <input type="text" class="form-control" id="firstNameInput" placeholder="Your First Name" required>
+                                            <label for="firstNameInput">First Name</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <input type="text" class="form-control" id="lastNameInput" placeholder="Your Last Name" required>
+                                            <label for="lastNameInput">Last Name</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <input type="email" class="form-control" id="emailInput" placeholder="Email Address" required>
+                                            <label for="emailInput">Email Address</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <input type="text" class="form-control" id="destinationInput" placeholder="Preferred Destination">
+                                            <label for="destinationInput">Preferred Destination</label>
+                                        </div>     
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <input type="tel" class="form-control" id="phoneInput" placeholder="Phone Number">
+                                            <label for="phoneInput">Phone Number</label>
+                                        </div>  
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-floating">
+                                            <input type="text" class="form-control" id="subjectInput" placeholder="Subject" required>
+                                            <label for="subjectInput">Subject</label>
+                                        </div>  
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="text-area">
+                                            <textarea class="form-control" placeholder="Tell us about your trip..." rows="5" id="messageTextarea" required></textarea>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="inputCity" class="form-label">City</label>
+                                        <input type="text" class="form-control" id="inputCity">
+                                    </div>
+                                    <div class="col-6 col-md-3">
+                                        <label for="inputState" class="form-label">State</label>
+                                        <select id="inputState" class="form-select">
+                                            <option selected>Choose...</option>
+                                            <option>Gujarat</option>
+                                            <option>UP</option>
+                                            <option>Tamil</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-6 col-md-3">
+                                        <label for="inputZip" class="form-label">Zip</label>
+                                        <input type="number" class="form-control" id="inputZip">
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="gridCheck">
+                                        <label class="form-check-label" for="gridCheck">
+                                            Remember me
+                                        </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn">Submit</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="map" data-aos="zoom-in">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d628903.3496915728!2d77.255439!3d42.462091!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3885ab108e4effa9%3A0x7621f668ba6d1c83!2sIssyk%20Kul!5e1!3m2!1sen!2sus!4v1735638384209!5m2!1sen!2sus" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+      <!--*********************************************** footer section *****************************************-->
+    <section id="footer">
+        <div class="container">
+            <footer>
+                <div class="row g-3">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="travila footer-part">
+                            <div class="title">
+                                <img src="./accets/media/svg/nav-logo.svg" alt="footer logo" class="img-fluid">
+                            </div>
+                            <div class="content">
+                                <p class="d-flex align-items-center gap-3">
+                                    <span><i class="fa fa-map-marker"></i></span>
+                                    4517 Washington Ave. Manchester, Kentucky 39495
+                                </p>
+                                <p class="d-flex align-items-center gap-3">
+                                    <span class="material-symbols-outlined dark">schedule</span>
+                                    Hours: 8:00 - 17:00, Mon - Sat
+                                </p>
+                                <p class="d-flex align-items-center gap-3">
+                                    <span><i class="fa fa-envelope mail"></i></span>
+                                    <a href="mailto:support@travila.com">support@travila.com</a>
+                                </p>    
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-4">
+                        <div class="services footer-part">
+                            <div class="title"><h6>Services</h6></div>
+                            <div class="content d-flex gap-4">
+                                <div class="d-block">
+                                    <a href="./index.html#recommended_section">Tour Guide</a>
+                                    <a href="./index.html#popular_section">Tour Booking</a>
+                                    <a href="./index.html#book_now_section">Hotel Booking</a>
+                                </div>
+                                <div class="d-block">
+                                    <a href="./index.html#flight_deals_section">Ticket Booking</a>
+                                    <a href="./index.html#book_now_section">Rental Services</a>
+                                    <a href="./index.html#destinations_section">Travel Planner</a>
+                                </div>
+                            </div>
+                        </div>  
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="subscribe footer-part">
+                            <div class="title"><h6>Subscribe For Newsletter</h6></div>
+                            <div class="content">
+                                <form id="newsletterForm" class="newsletter-form">
+                                    <div class="group d-flex align-items-center mb-2">
+                                        <div class="ok d-flex align-items-center">
+                                            <span><i class="fa fa-envelope-o"></i></span>
+                                            <input type="email" id="newsletterEmail" class="form-control" placeholder="Enter your email" required>
+                                        </div>
+                                        <button class="btn a-btn" type="submit">Subscribe</button>
+                                    </div>
+                                </form>
+                                <p><small>No ads. No trials. No commitments</small></p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="row g-3 mt-2">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="follow parts">
+                            <div class="title"><h6>Follow us</h6></div>
+                            <div class="d-flex gap-3 info">
+
+                                <a href="#" class="logo btn">
+                                    <img src="./accets/media/svg/insta 1.svg" alt="insta 1" class="img-fluid img-1">
+                                    <img src="./accets/media/svg/insta 2.svg" alt="insta 2" class="img-fluid img-2">
+                                </a>
+
+                                <a href="#" class="logo btn">
+                                    <img src="./accets/media/svg/fb 1.svg" alt="fb 1" class="img-fluid img-1">
+                                    <img src="./accets/media/svg/fb 2.svg" alt="fb 2" class="img-fluid img-2">
+                                </a>
+
+                                <a href="#" class="logo btn">
+                                    <img src="./accets/media/svg/x 1.svg" alt="x 1" class="img-fluid img-1">
+                                    <img src="./accets/media/svg/x 2.svg" alt="insta 2" class="img-fluid img-2">
+                                </a>
+                                
+                                <a href="#" class="logo btn">
+                                    <img src="./accets/media/svg/yt 1.svg" alt="yt 1" class="img-fluid img-1">
+                                    <img src="./accets/media/svg/yt 2.svg" alt="yt 2" class="img-fluid img-2">
+                                </a>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="parts help">
+                            <div class="title gap-2 d-flex align-items-center">
+                                <img src="./accets/media/svg/phone.svg.svg" alt="phone" class="img-fluid">
+                                <h6 class="m-0">Need help? Call us</h6>
+                            </div>
+                            <div class="info">
+                                <a href="https://wa.me/18002228888" target="_blank" rel="noopener" class="text-decoration-none"><h4>1-800-222-8888</h4></a>
+                            </div>
+                        </div>    
+                    </div>  
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="payment parts">
+                            <div class="title"><h6>Payments</h6></div>
+                            <div class="info d-flex gap-3 pay">
+                                <img src="./accets/media/svg/paypal.png.svg" alt="paypal" class="img-fluid">
+                                <img src="./accets/media/svg/stripe.png.svg" alt="stripe" class="img-fluid">
+                                <img src="./accets/media/svg/mastercard.png.svg" alt="mastercard" class="img-fluid">
+                                <img src="./accets/media/svg/skrill.png.svg" alt="skrill" class="img-fluid">
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="copy d-block gap-3 pt-3 mt-3 justify-content-between d-md-flex  border-top">
+                    <p>© 2026 Travila Inc. All rights reserved.</p>
+                    <div>
+                        <a href="#">Privacy policy</a>   
+                        <a href="#">Legal notice</a>
+                        <a href="#">Accessibility</a>
+                        <a href="#">Terms </a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </section>
+
+    <!--******************************* Toast Notification ******************************-->
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1080;">
+        <div id="travilaToast" class="toast align-items-center text-white bg-dark border-0 rounded-3 shadow" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body fw-medium" id="travilaToastBody">Message sent!</div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto shadow-none" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <!--******************************* bootstrap js ******************************-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    <!--******************************* animation js ******************************-->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init({ once: true, duration: 700 });
+
+        function showToast(message) {
+            var toastEl = document.getElementById("travilaToast");
+            document.getElementById("travilaToastBody").textContent = message;
+            var toast = bootstrap.Toast.getOrCreateInstance(toastEl, { delay: 3500 });
+            toast.show();
+        }
+
+        window.addEventListener("scroll", function() {
+            var header = document.getElementById("header");
+            if (window.scrollY > 50 || document.documentElement.scrollTop > 50) {
+                header.classList.add("changeColor");
+            } else {
+                header.classList.remove("changeColor");
+            }
+        });
+
+        document.querySelectorAll(".lang-option").forEach(function(item) {
+            item.addEventListener("click", function(e) {
+                e.preventDefault();
+                document.querySelector(".lang-label").textContent = item.dataset.lang;
+                showToast("Language switched to " + item.textContent);
+            });
+        });
+        document.querySelectorAll(".currency-option").forEach(function(item) {
+            item.addEventListener("click", function(e) {
+                e.preventDefault();
+                document.querySelector(".currency-label").textContent = item.dataset.currency;
+                showToast("Currency switched to " + item.textContent);
+            });
+        });
+
+        var contactForm = document.getElementById("contactForm");
+        if (contactForm) {
+            contactForm.addEventListener("submit", function(e) {
+                e.preventDefault();
+                var name = document.getElementById("firstNameInput").value.trim();
+                showToast("Thanks " + (name || "traveler") + "! Your message has been sent.");
+                contactForm.reset();
+            });
+        }
+
+        var newsletterForm = document.getElementById("newsletterForm");
+        if (newsletterForm) {
+            newsletterForm.addEventListener("submit", function(e) {
+                e.preventDefault();
+                var email = document.getElementById("newsletterEmail").value.trim();
+                if (email) {
+                    showToast("Subscribed " + email + " to Travila deals!");
+                    newsletterForm.reset();
+                }
+            });
+        }
+    </script>
+    <script src="./accets/js/motion.js"></script>
+</body>
+</html>

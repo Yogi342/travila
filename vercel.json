@@ -1,0 +1,7 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/travila", "destination": "/index.html" },
+    { "source": "/travila.html", "destination": "/index.html" }
+  ]
+}

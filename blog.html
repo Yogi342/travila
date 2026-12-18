@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Journal & Guides — Travila</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link rel="stylesheet" href="./accets/css/style.css">
+    <link rel="stylesheet" href="./accets/css/recponcive.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <header id="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="./index.html"><img src="./accets/media/svg/nav-logo.svg" alt="Travila" class="img-fluid"></a>
+                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="material-symbols-outlined sopen">menu</span><span class="material-symbols-outlined sclose">close</span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="./index.html" data-i18n="nav_home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./about.html" data-i18n="nav_about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./destinations.html">Destinations</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./tours.html" data-i18n="nav_tours">Tours</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="./blog.html" data-i18n="nav_blog">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./contact.html" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center nav-actions">
+                        <div class="dropdown">
+                            <a class="btn dropdown-toggle d-flex align-items-center gap-1" href="#" role="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                <span class="material-symbols-outlined">language</span><span class="lang-label">EN</span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="EN">English (EN)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="HI">हिन्दी (HI)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="ES">Español (ES)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="FR">Français (FR)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="DE">Deutsch (DE)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="JA">日本語 (JA)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="AR">العربية (AR)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="PT">Português (PT)</a></li>
+                            </ul>
+                        </div>
+                        <div class="dropdown">
+                            <a class="btn dropdown-toggle d-flex align-items-center gap-1" href="#" role="button" id="currencyDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                <span class="currency-label">USD</span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="currencyDropdown">
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="USD">USD ($)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="EUR">EUR (€)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="GBP">GBP (£)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="INR">INR (₹)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="JPY">JPY (¥)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="AED">AED (د.إ)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="CAD">CAD (C$)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="AUD">AUD (A$)</a></li>
+                            </ul>
+                        </div>
+                        <a href="./booking.html" class="nav-book-btn">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="badge bg-dark text-warning rounded-pill px-3 py-2 mb-3 fw-bold">News, Tips & Guides</span>
+            <h1>2026 Travel Journal</h1>
+            <p class="lead text-secondary mt-2">Packing playbooks, hidden neighborhood dining, and insider airport hacks from our global editors.</p>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up">
+                    <div class="glass-card overflow-hidden h-100 d-flex flex-column">
+                        <img src="./accets/media/svg/news1.png.svg" alt="Cultural" class="w-100" style="height:220px;object-fit:cover;">
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <span class="badge bg-light text-dark border align-self-start mb-2 rounded-pill">Culture · 6 min read</span>
+                            <h5 class="fw-bold">Ultimate Travel Planning Guide: 10 Tips for a Seamless Journey</h5>
+                            <p class="text-secondary small flex-grow-1">From smart carry-on layering to booking golden-hour museum passes weeks ahead.</p>
+                            <a href="./destination-detail.html?place=paris" class="btn a-btn btn-sm align-self-start mt-2">Read Guide</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="glass-card overflow-hidden h-100 d-flex flex-column">
+                        <img src="./accets/media/svg/news2.png.svg" alt="Travel" class="w-100" style="height:220px;object-fit:cover;">
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <span class="badge bg-light text-dark border align-self-start mb-2 rounded-pill">Travel · 5 min read</span>
+                            <h5 class="fw-bold">Top 10 Romantic Canal & Coastal Destinations for 2026</h5>
+                            <p class="text-secondary small flex-grow-1">Why Venice, Lisbon, and Amsterdam remain unbeatable for slow twilight travel.</p>
+                            <a href="./destination-detail.html?place=venice" class="btn a-btn btn-sm align-self-start mt-2">Read Guide</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="glass-card overflow-hidden h-100 d-flex flex-column">
+                        <img src="./accets/media/svg/news3.png.svg" alt="Discovery" class="w-100" style="height:220px;object-fit:cover;">
+                        <div class="p-4 d-flex flex-column flex-grow-1">
+                            <span class="badge bg-light text-dark border align-self-start mb-2 rounded-pill">Discovery · 7 min read</span>
+                            <h5 class="fw-bold">How to Discover Authentic Local Markets Without Tourist Crowds</h5>
+                            <p class="text-secondary small flex-grow-1">Timing your morning visits in Budapest, London, and New York like a local.</p>
+                            <a href="./destination-detail.html?place=budapest" class="btn a-btn btn-sm align-self-start mt-2">Read Guide</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="footer">
+        <div class="container">
+            <footer>
+                <div class="copy d-block gap-3 pt-3 mt-3 justify-content-between d-md-flex border-top">
+                    <p>© 2026 Travila Inc. All rights reserved.</p>
+                    <div>
+                        <a href="./index.html">Home</a>
+                        <a href="./about.html">About</a>
+                        <a href="./destinations.html">Destinations</a>
+                        <a href="./contact.html">Contact</a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./accets/js/i18n-currency.js"></script>
+    <script src="./accets/js/motion.js"></script>
+    <script>AOS.init({ once: true, duration: 700 });</script>
+</body>
+</html>

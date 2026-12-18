@@ -1,0 +1,1698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travila — Luxury Travel & Tour Booking</title>
+
+    <!--******************************* bootstrap css ******************************-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <!--******************************* style css ******************************-->
+    <link rel="stylesheet" href="./accets/css/style.css">
+    <link rel="stylesheet" href="./accets/css/recponcive.css">
+    
+
+    <!--******************************* google icon css ******************************-->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    
+    <!--******************************* slider css ******************************-->
+    <link rel="stylesheet" href="./accets/css/slick-theme.css">
+    <link rel="stylesheet" href="./accets/css/slick.css">
+
+
+    <!--******************************* animation css ******************************-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+<body>
+
+    <!--*********************************************** header *****************************************-->
+    <header id="header" class="header-dark-hero">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="./index.html"><img src="./accets/media/svg/nav-logo.svg" alt="Travila" class="img-fluid"></a>
+                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="material-symbols-outlined sopen">menu</span><span class="material-symbols-outlined sclose">close</span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link active" href="./index.html" data-i18n="nav_home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./about.html" data-i18n="nav_about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./destinations.html">Destinations</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./tours.html" data-i18n="nav_tours">Tours</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./blog.html" data-i18n="nav_blog">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./contact.html" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center nav-actions">
+                        <div class="dropdown">
+                            <a class="btn dropdown-toggle d-flex align-items-center gap-1" href="#" role="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                <span class="material-symbols-outlined">language</span><span class="lang-label">EN</span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="EN">English (EN)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="HI">हिन्दी (HI)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="ES">Español (ES)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="FR">Français (FR)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="DE">Deutsch (DE)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="JA">日本語 (JA)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="AR">العربية (AR)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="PT">Português (PT)</a></li>
+                            </ul>
+                        </div>
+                        <div class="dropdown">
+                            <a class="btn dropdown-toggle d-flex align-items-center gap-1" href="#" role="button" id="currencyDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                <span class="currency-label">USD</span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="currencyDropdown">
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="USD">USD ($)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="EUR">EUR (€)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="GBP">GBP (£)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="INR">INR (₹)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="JPY">JPY (¥)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="AED">AED (د.إ)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="CAD">CAD (C$)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="AUD">AUD (A$)</a></li>
+                            </ul>
+                        </div>
+                        <a href="./booking.html" class="nav-book-btn">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!--*********************************************** 3D Earth Hero section *****************************************-->
+    <section id="hero_section" class="overflow-hidden">
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="container">
+            <div class="hero">
+                <div class="hero-content">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-6">
+                            <div class="info" data-aos="fade-down">
+                                <h1 class="mt-2 mb-3" data-i18n="hero_title">Where Do You Want to Go?</h1>
+                                <p class="mb-3" data-i18n="hero_sub">Spin the 3D globe, pick your dream destination, and unlock curated luxury tours, instant flight deals, and 24/7 concierge support.</p>
+                                <div class="d-flex flex-wrap gap-2 mb-4" id="quickDestChips">
+                                    <button type="button" class="quick-dest-chip active" data-slug="venice" data-label="Venice, Italy">🇮🇹 Venice</button>
+                                    <button type="button" class="quick-dest-chip" data-slug="paris" data-label="Paris, France">🇫🇷 Paris</button>
+                                    <button type="button" class="quick-dest-chip" data-slug="new-york" data-label="New York, USA">🇺🇸 New York</button>
+                                    <button type="button" class="quick-dest-chip" data-slug="london" data-label="London, UK">🇬🇧 London</button>
+                                    <button type="button" class="quick-dest-chip" data-slug="lisbon" data-label="Lisbon, Portugal">🇵🇹 Lisbon</button>
+                                    <button type="button" class="quick-dest-chip" data-slug="amsterdam" data-label="Amsterdam, NL">🇳🇱 Amsterdam</button>
+                                </div>
+                            </div>
+
+                            <div class="details d-block" data-aos="fade-up">
+                                <div class="d-flex flex-wrap flex-sm-nowrap gap-2 option" id="heroTabs">
+                                    <button type="button" class="btn a-btn active" data-tab="Tour">Tour</button>
+                                    <button type="button" class="btn a-btn" data-tab="Hotels">Hotels</button>
+                                    <button type="button" class="btn a-btn" data-tab="Tickets">Tickets</button>
+                                    <button type="button" class="btn a-btn" data-tab="Rental">Rental</button>
+                                    <button type="button" class="btn a-btn" data-tab="Activities">Activities</button>
+                                </div>
+                                <div class="more-datails mt-3">
+                                    <div class="row g-3">
+                                        <div class="col-12">
+                                            <label for="whereToInput" class="m-0 d-block"><small>Destination</small></label>
+                                            <div class="d-flex align-items-center gap-2 mt-1">
+                                                <img src="./accets/media/svg/Vector.svg" alt="location" class="img-fluid">
+                                                <input id="whereToInput" list="destinationOptions" type="text" class="form-control border-0 bg-transparent fw-bold p-0 shadow-none" placeholder="Where do you want to go? (e.g. Venice, Paris...)" data-i18n-placeholder="search_placeholder" value="Venice, Italy">
+                                                <datalist id="destinationOptions">
+                                                    <option value="Venice, Italy">
+                                                    <option value="Paris, France">
+                                                    <option value="New York, USA">
+                                                    <option value="London, UK">
+                                                    <option value="Lisbon, Portugal">
+                                                    <option value="Amsterdam, Netherlands">
+                                                    <option value="Budapest, Hungary">
+                                                    <option value="Ottawa, Canada">
+                                                </datalist>
+                                            </div>
+                                        </div>
+                                        <div class="col-sm-4">
+                                            <label for="searchCheckIn" class="m-0 d-block"><small data-i18n="lbl_checkin">Check In</small></label>
+                                            <input id="searchCheckIn" type="date" class="form-control form-control-sm border-0 bg-transparent fw-bold p-0 shadow-none mt-1" value="2026-12-20">
+                                        </div>
+                                        <div class="col-sm-4">
+                                            <label for="searchCheckOut" class="m-0 d-block"><small data-i18n="lbl_checkout">Check Out</small></label>
+                                            <input id="searchCheckOut" type="date" class="form-control form-control-sm border-0 bg-transparent fw-bold p-0 shadow-none mt-1" value="2026-12-27">
+                                        </div>
+                                        <div class="col-sm-4">
+                                            <label for="searchGuests" class="m-0 d-block"><small data-i18n="lbl_guests">Travelers</small></label>
+                                            <select id="searchGuests" class="form-select form-select-sm border-0 bg-transparent fw-bold p-0 shadow-none mt-1">
+                                                <option value="2 adults, 2 children" selected>2 adults, 2 children</option>
+                                                <option value="2 adults">2 adults</option>
+                                                <option value="1 adult">1 adult</option>
+                                                <option value="4 adults">4 adults</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="d-flex mt-3 justify-content-between align-items-center gap-3 px-1">
+                                    <button type="button" id="heroSearchBtn" class="btn d-flex align-items-center gap-2 search">
+                                        <span class="material-symbols-outlined">flight_takeoff</span><span data-i18n="search_btn">Explore Now</span>
+                                    </button>
+                                    <a href="./contact.html" class="d-flex align-items-center gap-2 text-decoration-none">
+                                        <img src="./accets/media/svg/user.svg.svg" alt="user" class="img-fluid">
+                                        <p class="m-0"><small>24/7 Concierge</small></p>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="earth-stage" data-aos="zoom-in">
+                                <div id="earth3dContainer"></div>
+                                <div class="earth-travel-card">
+                                    <div class="d-flex justify-content-between align-items-center mb-2">
+                                        <div>
+                                            <span class="badge bg-warning text-dark rounded-pill me-1" id="earthActiveCountry">Italy</span>
+                                            <strong class="fs-5" id="earthActiveCity">Venice</strong>
+                                        </div>
+                                        <span class="fw-bold text-warning" id="earthActivePrice" data-price-usd="189">$189</span>
+                                    </div>
+                                    <div class="d-flex gap-2">
+                                        <a id="earthTravelLink" href="./destination-detail.html?place=venice" class="btn btn-sm btn-outline-light rounded-pill flex-grow-1 fw-bold">Travel Here →</a>
+                                        <a id="earthBookLink" href="./booking.html?place=venice" class="btn btn-sm a-btn flex-grow-1 py-1">Book Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--*********************************************** Live Traveler Flight Strip *****************************************-->
+    <div class="traveler-flight-strip">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between gap-3">
+                <small class="fw-bold text-warning text-nowrap">LIVE TRAVELERS</small>
+                <div class="flight-track flex-grow-1">
+                    <span class="material-symbols-outlined flying-plane">flight</span>
+                </div>
+                <small class="text-white-50 text-nowrap d-none d-sm-inline">NYC ✈ PAR · LON ✈ LIS · VEN ✈ BUD</small>
+            </div>
+        </div>
+    </div>
+
+    <!--*********************************************** popular section *****************************************-->
+    <section id="popular_section">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4" data-aos="fade-down">
+                <div class="title-section text-center text-md-start mb-3 mb-md-0">
+                    <span class="eyebrow">World Wonders</span>
+                    <h2 data-i18n="sec_popular_title">Popular Destinations</h2>
+                    <h6 data-i18n="sec_popular_sub">Navigate the Globe with Confidence</h6>
+                </div>
+                <div class="d-flex justify-content-center gap-2">
+                    <button type="button" class="landmark-nav-btn" id="landmarkPrev" aria-label="Previous landmarks">
+                        <span class="material-symbols-outlined">arrow_back</span>
+                    </button>
+                    <button type="button" class="landmark-nav-btn" id="landmarkNext" aria-label="Next landmarks">
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </button>
+                </div>
+            </div>
+            <div class="landmark-carousel-wrap" data-aos="fade-up">
+                <div class="landmark-track" id="landmarkTrack">
+                    <a href="./destination-detail.html?place=paris" class="landmark-card">
+                        <img src="./accets/media/svg/populae 1.svg" alt="Eiffel Tower">
+                        <div class="landmark-overlay">
+                            <span class="landmark-country">🇫🇷 France</span>
+                            <div>
+                                <div class="landmark-title">Eiffel Tower</div>
+                                <div class="landmark-tours">480 Tours · ★ 4.97</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="./destinations.html" class="landmark-card">
+                        <img src="./accets/media/svg/populae 2.svg" alt="Machu Picchu">
+                        <div class="landmark-overlay">
+                            <span class="landmark-country">🇵🇪 Peru</span>
+                            <div>
+                                <div class="landmark-title">Machu Picchu</div>
+                                <div class="landmark-tours">215 Tours · ★ 4.95</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="./destinations.html" class="landmark-card">
+                        <img src="./accets/media/svg/populae 3.svg" alt="Great Wall">
+                        <div class="landmark-overlay">
+                            <span class="landmark-country">🇨🇳 China</span>
+                            <div>
+                                <div class="landmark-title">Great Wall</div>
+                                <div class="landmark-tours">310 Tours · ★ 4.92</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="./destination-detail.html?place=new-york" class="landmark-card">
+                        <img src="./accets/media/svg/populae 4.svg" alt="Statue of Liberty">
+                        <div class="landmark-overlay">
+                            <span class="landmark-country">🇺🇸 New York</span>
+                            <div>
+                                <div class="landmark-title">Statue of Liberty</div>
+                                <div class="landmark-tours">520 Tours · ★ 4.96</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="./destinations.html" class="landmark-card">
+                        <img src="./accets/media/svg/populae 5.svg" alt="Taj Mahal">
+                        <div class="landmark-overlay">
+                            <span class="landmark-country">🇮🇳 India</span>
+                            <div>
+                                <div class="landmark-title">Taj Mahal</div>
+                                <div class="landmark-tours">390 Tours · ★ 4.98</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="./destinations.html" class="landmark-card">
+                        <img src="./accets/media/svg/populae 6.svg" alt="Sydney">
+                        <div class="landmark-overlay">
+                            <span class="landmark-country">🇦🇺 Australia</span>
+                            <div>
+                                <div class="landmark-title">Sydney Opera</div>
+                                <div class="landmark-tours">275 Tours · ★ 4.91</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="./destination-detail.html?place=venice" class="landmark-card">
+                        <img src="./accets/media/svg/populae 7.svg" alt="Colosseum">
+                        <div class="landmark-overlay">
+                            <span class="landmark-country">🇮🇹 Italy</span>
+                            <div>
+                                <div class="landmark-title">Colosseum</div>
+                                <div class="landmark-tours">410 Tours · ★ 4.94</div>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="./tours.html" class="landmark-card">
+                        <img src="./accets/media/svg/populae 8.svg" alt="Grand Canyon">
+                        <div class="landmark-overlay">
+                            <span class="landmark-country">🇺🇸 Arizona</span>
+                            <div>
+                                <div class="landmark-title">Grand Canyon</div>
+                                <div class="landmark-tours">295 Tours · ★ 4.98</div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--*********************************************** Recommended section *****************************************-->
+    <section id="recommended_section">
+        <div class="container">
+            <div class="title-section text-center" data-aos="fade-down">
+                <span class="eyebrow" data-i18n="sec_rec_eyebrow">Curated Experiences</span>
+                <h2 data-i18n="sec_rec_title">Recommended For You</h2>
+                <h6 data-i18n="sec_rec_sub">The best booking platform you can trust</h6>
+            </div>
+            <div class="recommended mt-4">
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card img-fluid journey journey-1" data-aos="zoom-in-up">
+                            <img class="card-img-top place" src="./accets/media/svg/journey 1.svg" alt="California Sunset Cruise">
+                            <div class="card-img-overlay d-flex justify-content-between px-4">
+                                <p class="rating">Top Rated</p>
+                                <div class="fav"><img src="./accets/media/svg/heart.svg" alt="heart" class="img-fluid"></div>
+                            </div>
+                            <div class="card-text place-details px-3">
+                                <p class="reviews-rating d-flex align-items-center"><img src="./accets/media/svg/star.svg" alt="star" class="img-fluid">4.96 <span>(672 reviews)</span></p>
+                                <h5>California Sunset / Twilight Boat Cruise</h5>
+                                <div class="d-flex gap-4">
+                                    <p><img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid me-2">2 days 3 nights</p>
+                                    <p><img src="./accets/media/svg/user.svg.svg" alt="user" class="img-fluid me-2">4-6 guest</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <h5 class="d-flex align-items-end m-0" data-price-usd="48.25" data-price-suffix="/person">$48.25 <p>/person</p></h5>
+                                    <a href="./booking.html?place=new-york" class="text-decoration-none"><p><small>Book Now</small></p></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card img-fluid journey journey-2" data-aos="zoom-in-up">
+                            <img class="card-img-top place" src="./accets/media/svg/journey 2.svg" alt="NYC Food Tour">
+                            <div class="card-img-overlay d-flex justify-content-between px-4">
+                                <p class="rating new">Best Sale</p>
+                                <div class="fav"><img src="./accets/media/svg/heart.svg" alt="heart" class="img-fluid"></div>
+                            </div>
+                            <div class="card-text place-details px-3">
+                                <p class="reviews-rating d-flex align-items-center"><img src="./accets/media/svg/star.svg" alt="star" class="img-fluid">4.94 <span>(518 reviews)</span></p>
+                                <h5>NYC: Food Tastings and Culture Tour</h5>
+                                <div class="d-flex gap-4">
+                                    <p><img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid me-2">2 days 3 nights</p>
+                                    <p><img src="./accets/media/svg/user.svg.svg" alt="user" class="img-fluid me-2">4-6 guest</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <h5 class="d-flex align-items-end m-0" data-price-usd="17.32" data-price-suffix="/person">$17.32 <p>/person</p></h5>
+                                    <a href="./booking.html?place=new-york" class="text-decoration-none"><p><small>Book Now</small></p></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card img-fluid journey journey-3" data-aos="zoom-in-up">
+                            <img class="card-img-top place" src="./accets/media/svg/journey 3.svg" alt="Grand Canyon">
+                            <div class="card-img-overlay d-flex justify-content-between px-4">
+                                <p class="rating">25% off</p>
+                                <div class="fav"><img src="./accets/media/svg/heart.svg" alt="heart" class="img-fluid"></div>
+                            </div>
+                            <div class="card-text place-details px-3">
+                                <p class="reviews-rating d-flex align-items-center"><img src="./accets/media/svg/star.svg" alt="star" class="img-fluid">4.98 <span>(845 reviews)</span></p>
+                                <h5>Grand Canyon Horseshoe Bend 2 Days</h5>
+                                <div class="d-flex gap-4">
+                                    <p><img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid me-2">2 days 3 nights</p>
+                                    <p><img src="./accets/media/svg/user.svg.svg" alt="user" class="img-fluid me-2">4-6 guest</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <h5 class="d-flex align-items-end m-0" data-price-usd="15.63" data-price-suffix="/person">$15.63 <p>/person</p></h5>
+                                    <a href="./booking.html?place=new-york" class="text-decoration-none"><p><small>Book Now</small></p></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card img-fluid journey journey-4" data-aos="zoom-in-up">
+                            <img class="card-img-top place" src="./accets/media/svg/journey 1.svg" alt="Venice Lagoon">
+                            <div class="card-img-overlay d-flex justify-content-between px-4">
+                                <p class="rating">Top Rated</p>
+                                <div class="fav"><img src="./accets/media/svg/heart.svg" alt="heart" class="img-fluid"></div>
+                            </div>
+                            <div class="card-text place-details px-3">
+                                <p class="reviews-rating d-flex align-items-center"><img src="./accets/media/svg/star.svg" alt="star" class="img-fluid">4.97 <span>(492 reviews)</span></p>
+                                <h5>Venice Grand Canal & Murano Private Sail</h5>
+                                <div class="d-flex gap-4">
+                                    <p><img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid me-2">3 days 2 nights</p>
+                                    <p><img src="./accets/media/svg/user.svg.svg" alt="user" class="img-fluid me-2">2-4 guest</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <h5 class="d-flex align-items-end m-0" data-price-usd="89.50" data-price-suffix="/person">$89.50 <p>/person</p></h5>
+                                    <a href="./booking.html?place=venice" class="text-decoration-none"><p><small>Book Now</small></p></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card img-fluid journey journey-5" data-aos="zoom-in-up">
+                            <img class="card-img-top place" src="./accets/media/svg/journey 2.svg" alt="Paris Seine">
+                            <div class="card-img-overlay d-flex justify-content-between px-4">
+                                <p class="rating new">Luxury Pick</p>
+                                <div class="fav"><img src="./accets/media/svg/heart.svg" alt="heart" class="img-fluid"></div>
+                            </div>
+                            <div class="card-text place-details px-3">
+                                <p class="reviews-rating d-flex align-items-center"><img src="./accets/media/svg/star.svg" alt="star" class="img-fluid">4.99 <span>(910 reviews)</span></p>
+                                <h5>Paris Midnight Seine & Louvre VIP Pass</h5>
+                                <div class="d-flex gap-4">
+                                    <p><img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid me-2">3 days 4 nights</p>
+                                    <p><img src="./accets/media/svg/user.svg.svg" alt="user" class="img-fluid me-2">2-6 guest</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <h5 class="d-flex align-items-end m-0" data-price-usd="112.00" data-price-suffix="/person">$112.00 <p>/person</p></h5>
+                                    <a href="./booking.html?place=paris" class="text-decoration-none"><p><small>Book Now</small></p></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in-up">
+                        <div class="card img-fluid journey journey-6">
+                            <img class="card-img-top place" src="./accets/media/svg/journey 3.svg" alt="Lisbon Sintra">
+                            <div class="card-img-overlay d-flex justify-content-between px-4">
+                                <p class="rating">20% off</p>
+                                <div class="fav"><img src="./accets/media/svg/heart.svg" alt="heart" class="img-fluid"></div>
+                            </div>
+                            <div class="card-text place-details px-3">
+                                <p class="reviews-rating d-flex align-items-center"><img src="./accets/media/svg/star.svg" alt="star" class="img-fluid">4.93 <span>(384 reviews)</span></p>
+                                <h5>Lisbon Coastline & Sintra Palaces Escape</h5>
+                                <div class="d-flex gap-4">
+                                    <p><img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid me-2">2 days 2 nights</p>
+                                    <p><img src="./accets/media/svg/user.svg.svg" alt="user" class="img-fluid me-2">2-5 guest</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center mt-4">
+                                    <h5 class="d-flex align-items-end m-0" data-price-usd="64.90" data-price-suffix="/person">$64.90 <p>/person</p></h5>
+                                    <a href="./booking.html?place=lisbon" class="text-decoration-none"><p><small>Book Now</small></p></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex justify-content-center gap-2">
+                    <a href="./tours.html" class="a-btn btn mt-4 d-flex align-items-center justify-content-center gap-2">
+                        <span class="material-symbols-outlined">apps</span>Explore All Tours
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--*********************************************** statistics section *****************************************-->
+    <section id="statistics_section">
+        <div class="container">
+            <div class="statistics"  data-aos="fade-left">
+                <div class="row g-3">
+                    <div class="col-sm-6 col-md-3">
+                        <div class="clients stats">
+                            <h2 data-count-to="168" data-suffix="k">0</h2>
+                            <p>Happy Clients</p>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-3">
+                        <div class="destinations stats">
+                            <h2 class="h2-45" data-count-to="45" data-prefix="+" data-suffix="k">0</h2>
+                            <p>Destinations</p>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-3">
+                        <div class="branch stats">
+                            <h2 data-count-to="49" data-prefix="+">0</h2>
+                            <p>Global Branches</p>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6 col-md-3">
+                        <div class="campaigns stats">
+                            <h2 class="border-0" data-count-to="26" data-prefix="+" data-suffix="k">0</h2>
+                            <p>Curated Trips</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--*********************************************** Flight deals section *****************************************-->
+    <section id="flight_deals_section">
+        <div class="container">
+            <div class="title-section text-center"  data-aos="fade-down">
+                <h2 data-i18n="sec_deals_title">Flight Offers Deals</h2>
+                <h6 data-i18n="sec_deals_sub">Competitive fares for your route-specific searches. </h6>
+            </div>
+
+                <div class="flight-deals mt-4 slider " id="flightSlider" data-aos="zoom-out">
+                    <div class="px-2">
+                        <div class="offer">
+                            <div class="deal d-flex">
+                                <div class="image"><img src="./accets/media/svg/flight.png.svg" alt="flight 1" class="img-fluid"></div>
+                                <div class="info">
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <div class="left-side">
+                                                <p class="d-flex align-items-center">
+                                                    <img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid">
+                                                    19 Jun 2024
+                                                </p>
+                                                <div class="d-flex align-items-center mb-4">
+                                                    <h5 class="m-0">Denmark</h5> 
+                                                    <img src="./accets/media/svg/direction.svg" alt="direction" class="ms-1 img-fluid">
+                                                </div>
+                                                <p class="mb-2">Business</p>
+                                                <h5 data-price-usd="288.15">$288.15</h5>
+                                                <p class="bottom">18 Seats left</p>
+                                            </div>
+                                        </div>
+                                        <div class="col-6">
+                                            <div class="right-side">
+                                                <p class="d-flex align-items-center">
+                                                    <img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid">
+                                                    16 Jun 2024
+                                                </p>
+                                                <h5 class="mb-4">New York</h5>
+                                                <p class="mb-2">Business</p>
+                                                <h5 data-price-usd="288.15">$288.15</h5>
+                                                <p class="bottom text-end"><small>Book Now</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div class="deal d-flex mt-3">
+                                <div class="image"><img src="./accets/media/svg/flight4.png.svg" alt="flight 4" class="img-fluid"></div>
+                                <div class="info">
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <div class="left-side">
+                                                <p class="d-flex align-items-center">
+                                                    <img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid">
+                                                    19 Jun 2024
+                                                </p>
+                                                <div class="d-flex align-items-center mb-4">
+                                                    <h5 class="m-0">Denmark</h5> 
+                                                    <img src="./accets/media/svg/direction.svg" alt="direction" class="ms-1 img-fluid">
+                                                </div>
+                                                <p class="mb-2">Business</p>
+                                                <h5 data-price-usd="288.15">$288.15</h5>
+                                                <p class="bottom">18 Seats left</p>
+                                            </div>
+                                        </div>
+                                        <div class="col-6">
+                                            <div class="right-side">
+                                                <p class="d-flex align-items-center">
+                                                    <img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid">
+                                                    16 Jun 2024
+                                                </p>
+                                                <h5 class="mb-4">New York</h5>
+                                                <p class="mb-2">Business</p>
+                                                <h5 data-price-usd="288.15">$288.15</h5>
+                                                <p class="bottom text-end"><small>Book Now</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-2">
+                        <div class="offer">
+                            <div class="deal d-flex">
+                                <div class="image"><img src="./accets/media/svg/flight2.png.svg" alt="flight 1" class="img-fluid"></div>
+                                <div class="info">
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <div class="left-side">
+                                                <p class="d-flex align-items-center">
+                                                    <img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid">
+                                                    19 Jun 2024
+                                                </p>
+                                                <div class="d-flex align-items-center mb-4">
+                                                    <h5 class="m-0">Denmark</h5> 
+                                                    <img src="./accets/media/svg/direction.svg" alt="direction" class="ms-1 img-fluid">
+                                                </div>
+                                                <p class="mb-2">Business</p>
+                                                <h5 data-price-usd="288.15">$288.15</h5>
+                                                <p class="bottom">18 Seats left</p>
+                                            </div>
+                                        </div>
+                                        <div class="col-6">
+                                            <div class="right-side">
+                                                <p class="d-flex align-items-center">
+                                                    <img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid">
+                                                    16 Jun 2024
+                                                </p>
+                                                <h5 class="mb-4">New York</h5>
+                                                <p class="mb-2">Business</p>
+                                                <h5 data-price-usd="288.15">$288.15</h5>
+                                                <p class="bottom text-end"><small>Book Now</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div class="deal d-flex mt-3">
+                                <div class="image"><img src="./accets/media/svg/flight.png.svg" alt="flight 4" class="img-fluid"></div>
+                                <div class="info">
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <div class="left-side">
+                                                <p class="d-flex align-items-center">
+                                                    <img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid">
+                                                    19 Jun 2024
+                                                </p>
+                                                <div class="d-flex align-items-center mb-4">
+                                                    <h5 class="m-0">Denmark</h5> 
+                                                    <img src="./accets/media/svg/direction.svg" alt="direction" class="ms-1 img-fluid">
+                                                </div>
+                                                <p class="mb-2">Business</p>
+                                                <h5 data-price-usd="288.15">$288.15</h5>
+                                                <p class="bottom">18 Seats left</p>
+                                            </div>
+                                        </div>
+                                        <div class="col-6">
+                                            <div class="right-side">
+                                                <p class="d-flex align-items-center">
+                                                    <img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid">
+                                                    16 Jun 2024
+                                                </p>
+                                                <h5 class="mb-4">New York</h5>
+                                                <p class="mb-2">Business</p>
+                                                <h5 data-price-usd="288.15">$288.15</h5>
+                                                <p class="bottom text-end"><small>Book Now</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-2">
+                        <div class="offer">
+                            <div class="deal d-flex">
+                                <div class="image"><img src="./accets/media/svg/flight.png.svg" alt="flight 1" class="img-fluid"></div>
+                                <div class="info">
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <div class="left-side">
+                                                <p class="d-flex align-items-center">
+                                                    <img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid">
+                                                    19 Jun 2024
+                                                </p>
+                                                <div class="d-flex align-items-center mb-4">
+                                                    <h5 class="m-0">Denmark</h5> 
+                                                    <img src="./accets/media/svg/direction.svg" alt="direction" class="ms-1 img-fluid">
+                                                </div>
+                                                <p class="mb-2">Business</p>
+                                                <h5 data-price-usd="288.15">$288.15</h5>
+                                                <p class="bottom">18 Seats left</p>
+                                            </div>
+                                        </div>
+                                        <div class="col-6">
+                                            <div class="right-side">
+                                                <p class="d-flex align-items-center">
+                                                    <img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid">
+                                                    16 Jun 2024
+                                                </p>
+                                                <h5 class="mb-4">New York</h5>
+                                                <p class="mb-2">Business</p>
+                                                <h5 data-price-usd="288.15">$288.15</h5>
+                                                <p class="bottom text-end"><small>Book Now</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div class="deal d-flex mt-3">
+                                <div class="image"><img src="./accets/media/svg/flight4.png.svg" alt="flight 4" class="img-fluid"></div>
+                                <div class="info">
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <div class="left-side">
+                                                <p class="d-flex align-items-center">
+                                                    <img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid">
+                                                    19 Jun 2024
+                                                </p>
+                                                <div class="d-flex align-items-center mb-4">
+                                                    <h5 class="m-0">Denmark</h5> 
+                                                    <img src="./accets/media/svg/direction.svg" alt="direction" class="ms-1 img-fluid">
+                                                </div>
+                                                <p class="mb-2">Business</p>
+                                                <h5 data-price-usd="288.15">$288.15</h5>
+                                                <p class="bottom">18 Seats left</p>
+                                            </div>
+                                        </div>
+                                        <div class="col-6">
+                                            <div class="right-side">
+                                                <p class="d-flex align-items-center">
+                                                    <img src="./accets/media/svg/duration.svg.svg" alt="duration" class="img-fluid">
+                                                    16 Jun 2024
+                                                </p>
+                                                <h5 class="mb-4">New York</h5>
+                                                <p class="mb-2">Business</p>
+                                                <h5 data-price-usd="288.15">$288.15</h5>
+                                                <p class="bottom text-end"><small>Book Now</small></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <!--*********************************************** book now section *****************************************-->
+    <section id="book_now_section">
+        <div class="container">
+            <div class="book-now">
+                <div class="row g-3">
+                    <div class="col-lg-6">
+                        <div class="features d-flex gap-3 " data-aos="fade-right">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="support part">
+                                        <h5>24/7 Support</h5>
+                                        <p><small>We are here to help, before, during, and even after your trip.</small></p>
+                                        <img src="./accets/media/svg/support.png.svg" alt="Support" class="img-fluid d-block">
+                                        <img src="./accets/media/svg/support2.png.svg" alt="support2" class="img-fluid d-block mt-3">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="d-flex flex-column">
+                                        <div class="price part">
+                                            <h5>Best Price</h5>
+                                            <p><small>Price match within 48 hours of order confirmation</small></p>
+                                            <a href="#" class="a-btn btn d-flex align-items-center gap-2">View More <span class="material-symbols-outlined">east</span></a>
+                                        </div>
+                                        <div class="explore part mt-3">
+                                            <p>Save your time!</p>
+                                            <h5>Explore, Book, Soar: Your Journey Awaits!</h5>
+                                            <a href="#" class="a-btn btn d-flex align-items-center justify-content-center mt-4 gap-2">View More 
+                                                <span class="material-symbols-outlined">east</span></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="images px-3" data-aos="fade-left">
+                            <img src="./accets/media/svg/Group 1.svg" alt="Group 1" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--*********************************************** love us section *****************************************-->
+    <section id="love_us_section">
+        <div class="container">
+            <div class="love-us">
+                <div class="row">
+                    <div class="col-lg-5">
+                        <div class="image" data-aos="zoom-in-right">
+                            <img src="./accets/media/svg/img-love.png.svg" alt="love-us" class="img-fluid">
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="info" data-aos="zoom-in-left">
+                            <div class="title-section text-center text-md-start" data-aos="fade-down" data-aos-duration="1000">
+                                <h2>You Will love us</h2>
+                                <h6>Because more than 268 other customers have loved us too</h6>
+                            </div>
+                            <div class="part mt-4 px-2">
+                                <div class="row g-3">
+                                    <div class="col-sm-6">
+                                        <div class="option">
+                                            <div class="security d-flex gap-3">
+                                                <img src="./accets/media/svg/part 1.svg" alt="part" class="img-fluid mb-auto">
+                                                <div>
+                                                    <h5>Security Assurance</h5>
+                                                    <p>Demonstrates commitment to user data security through encryption and secure payment practices</p>
+                                                    <a href="#" class="btn d-flex align-items-center gap-2">Learn More 
+                                                        <span class="material-symbols-outlined">east</span></a>
+                                                </div>
+                                            </div>
+                                            <div class="Transparent d-flex gap-3 mt-4">
+                                                <img src="./accets/media/svg/part 3.svg" alt="part" class="img-fluid mb-auto">
+                                                <div>
+                                                    <h5> Transparent Policies</h5>
+                                                    <p>Demonstrates commitment to user data security through encryption and secure payment practices</p>
+                                                    <a href="#" class="btn d-flex align-items-center gap-2">Learn More 
+                                                        <span class="material-symbols-outlined">east</span></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="option">
+                                            <div class="Customer d-flex gap-3">
+                                                <img src="./accets/media/svg/part 1.svg" alt="part" class="img-fluid mb-auto">
+                                                <div>
+                                                    <h5> Customer Support</h5>
+                                                    <p>Demonstrates commitment to user data security through encryption and secure payment practices</p>
+                                                    <a href="#" class="btn d-flex align-items-center gap-2">Learn More 
+                                                        <span class="material-symbols-outlined">east</span></a>
+                                                </div>
+                                            </div>
+                                            <div class="Reputable d-flex gap-3 mt-4">
+                                                <img src="./accets/media/svg/part 3.svg" alt="part" class="img-fluid mb-auto">
+                                                <div>
+                                                    <h5> Reputable Affiliations</h5>
+                                                    <p>Demonstrates commitment to user data security through encryption and secure payment practices</p>
+                                                    <a href="#" class="btn d-flex align-items-center gap-2">Learn More 
+                                                        <span class="material-symbols-outlined">east</span></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--*********************************************** destinations section *****************************************-->
+    <section id="destinations_section">
+        <div class="container">
+            <div class="title-section text-center text-sm-start" data-aos="fade-down">
+                <span class="eyebrow" data-i18n="sec_dest_eyebrow">Explore By City</span>
+                <h2 data-i18n="sec_dest_title">Popular Destinations</h2>
+                <h6 data-i18n="sec_dest_sub">Favorite destinations based on customer reviews</h6>
+            </div>
+            <div class="destination mt-4">
+                <div class="d-flex flex-wrap gap-2 gap-sm-3 option mb-4 justify-content-start justify-content-sm-center" id="destFilterBar">
+                    <button type="button" class="filter-pill active" data-region="All">All Destinations</button>
+                    <button type="button" class="filter-pill" data-region="Europe">Europe</button>
+                    <button type="button" class="filter-pill" data-region="Americas">Americas</button>
+                    <button type="button" class="filter-pill" data-region="Top">Top Rated 4.9+</button>
+                </div>
+                <div class="popular-places">
+                    <div class="row g-3" id="homeDestinationsGrid">
+                        <div class="col-6 col-md-4 col-lg-3 dest-item" data-region="Europe" data-top="true">
+                            <div class="part p-2 p-sm-3" data-aos="fade-down">
+                                <img src="./accets/media/svg/popular.png.svg" alt="Venice" class="img-fluid">
+                                <div class="content mt-2">
+                                    <h5>Venice</h5>
+                                    <div class="d-flex align-items-center justify-content-between bottom-place">
+                                        <p class="m-0"><small>356 Tours, 248 Activities</small></p>
+                                        <div class="d-flex justify-content-center">
+                                            <a href="./destination-detail.html?place=venice" class="btn" aria-label="Explore Venice"><span class="material-symbols-outlined">arrow_right_alt</span></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3 dest-item" data-region="Europe" data-top="true">
+                            <div class="part p-2 p-sm-3" data-aos="fade-up">
+                                <img src="./accets/media/svg/popular2.png.svg" alt="Amsterdam" class="img-fluid">
+                                <div class="content mt-2">
+                                    <h5>Amsterdam</h5>
+                                    <div class="d-flex bottom-place align-items-center justify-content-between">
+                                        <p class="m-0"><small>312 Tours, 215 Activities</small></p>
+                                        <div class="d-flex justify-content-center">
+                                            <a href="./destination-detail.html?place=amsterdam" class="btn" aria-label="Explore Amsterdam"><span class="material-symbols-outlined">arrow_right_alt</span></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3 dest-item" data-region="Europe" data-top="false">
+                            <div class="part p-2 p-sm-3" data-aos="fade-down">
+                                <img src="./accets/media/svg/popular3.png.svg" alt="Budapest" class="img-fluid">
+                                <div class="content mt-2">
+                                    <h5>Budapest</h5>
+                                    <div class="d-flex align-items-center bottom-place justify-content-between">
+                                        <p class="m-0"><small>284 Tours, 190 Activities</small></p>
+                                        <div class="d-flex justify-content-center">
+                                            <a href="./destination-detail.html?place=budapest" class="btn" aria-label="Explore Budapest"><span class="material-symbols-outlined">arrow_right_alt</span></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3 dest-item" data-region="Europe" data-top="true">
+                            <div class="part p-2 p-sm-3" data-aos="fade-up">
+                                <img src="./accets/media/svg/popular4.png.svg" alt="Lisbon" class="img-fluid">
+                                <div class="content mt-2">
+                                    <h5>Lisbon</h5>
+                                    <div class="d-flex align-items-center bottom-place justify-content-between">
+                                        <p class="m-0"><small>340 Tours, 230 Activities</small></p>
+                                        <div class="d-flex justify-content-center">
+                                            <a href="./destination-detail.html?place=lisbon" class="btn" aria-label="Explore Lisbon"><span class="material-symbols-outlined">arrow_right_alt</span></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3 dest-item" data-region="Europe" data-top="true">
+                            <div class="part p-2 p-sm-3" data-aos="fade-down">
+                                <img src="./accets/media/svg/popular5.png.svg" alt="London" class="img-fluid">
+                                <div class="content mt-2">
+                                    <h5>London</h5>
+                                    <div class="d-flex align-items-center bottom-place justify-content-between">
+                                        <p class="m-0"><small>410 Tours, 320 Activities</small></p>
+                                        <div class="d-flex justify-content-center">
+                                            <a href="./destination-detail.html?place=london" class="btn" aria-label="Explore London"><span class="material-symbols-outlined">arrow_right_alt</span></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3 dest-item" data-region="Americas" data-top="false">
+                            <div class="part p-2 p-sm-3" data-aos="fade-up">
+                                <img src="./accets/media/svg/popular6.png.svg" alt="Ottawa" class="img-fluid">
+                                <div class="content mt-2">
+                                    <h5>Ottawa</h5>
+                                    <div class="d-flex align-items-center bottom-place justify-content-between">
+                                        <p class="m-0"><small>195 Tours, 140 Activities</small></p>
+                                        <div class="d-flex justify-content-center">
+                                            <a href="./destination-detail.html?place=ottawa" class="btn" aria-label="Explore Ottawa"><span class="material-symbols-outlined">arrow_right_alt</span></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3 dest-item" data-region="Europe" data-top="true">
+                            <div class="part p-2 p-sm-3" data-aos="fade-down">
+                                <img src="./accets/media/svg/popular7.png.svg" alt="Paris" class="img-fluid">
+                                <div class="content mt-2">
+                                    <h5>Paris</h5>
+                                    <div class="d-flex align-items-center bottom-place justify-content-between">
+                                        <p class="m-0"><small>480 Tours, 390 Activities</small></p>
+                                        <div class="d-flex justify-content-center">
+                                            <a href="./destination-detail.html?place=paris" class="btn" aria-label="Explore Paris"><span class="material-symbols-outlined">arrow_right_alt</span></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="part last p-2 p-sm-3" data-aos="fade-up">
+                                <h5>Crafting Your Perfect Travel Experience</h5>
+                                <a href="./destinations.html" class="btn d-flex bottom-place align-items-center">
+                                    <div><p class="m-0 text-start">Browse</p> <p class="text-start">All destinations</p></div>
+                                    <span class="material-symbols-outlined ms-auto">arrow_right_alt</span>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--*********************************************** video gallery section *****************************************-->
+    <section id="video_gallery_section">
+        <div class="container">
+            <div class="title-section text-center" data-aos="fade-down">
+                <span class="eyebrow" data-i18n="sec_video_eyebrow">2026 Cinema Reels</span>
+                <h2 data-i18n="sec_video_title">Journey to the Most Beautiful Places on Earth</h2>
+            </div>
+            <div class="video-gallery mt-4">
+                <div class="row g-3">
+                    <div class="col-md-5">
+                        <div class="video-card h-100" style="min-height: 380px;" data-aos="fade-right" data-video-title="Venice Golden Hour Canals" data-video-desc="Glide along the Grand Canal at sunset with private local guides.">
+                            <img src="./accets/media/svg/video.png.svg" alt="Venice Reel" class="img-fluid">
+                            <div class="play-btn"><span class="material-symbols-outlined">play_arrow</span></div>
+                            <div class="video-overlay">
+                                <span class="badge bg-warning text-dark align-self-start mb-2 rounded-pill">Italy · 4K Reel</span>
+                                <h5 class="fw-bold mb-0">Venice Golden Hour Canals</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-md-3">
+                        <div class="d-flex flex-column gap-3 h-100">
+                            <div class="video-card flex-fill" style="min-height: 180px;" data-aos="fade-up" data-video-title="Paris Midnight Lights" data-video-desc="Twilight strolls from Montmartre to the Eiffel Tower.">
+                                <img src="./accets/media/svg/video2.png.svg" alt="Paris Reel" class="img-fluid">
+                                <div class="play-btn"><span class="material-symbols-outlined">play_arrow</span></div>
+                                <div class="video-overlay">
+                                    <h6 class="fw-bold mb-0">Paris Midnight Lights</h6>
+                                </div>
+                            </div>
+                            <div class="video-card flex-fill" style="min-height: 180px;" data-aos="fade-up" data-video-title="Lisbon Coastal Cliffs" data-video-desc="Sailing the Tagus River and exploring Sintra's palaces.">
+                                <img src="./accets/media/svg/video3.png.svg" alt="Lisbon Reel" class="img-fluid">
+                                <div class="play-btn"><span class="material-symbols-outlined">play_arrow</span></div>
+                                <div class="video-overlay">
+                                    <h6 class="fw-bold mb-0">Lisbon Coastal Cliffs</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-md-4">
+                        <div class="d-flex flex-column gap-3 h-100">
+                            <div class="video-card flex-fill" style="min-height: 180px;" data-aos="fade-down" data-video-title="Amsterdam Canal Dawn" data-video-desc="Cycling historic bridges and private saloon boat cruises.">
+                                <img src="./accets/media/svg/video4.png.svg" alt="Amsterdam Reel" class="img-fluid">
+                                <div class="play-btn"><span class="material-symbols-outlined">play_arrow</span></div>
+                                <div class="video-overlay">
+                                    <h6 class="fw-bold mb-0">Amsterdam Canal Dawn</h6>
+                                </div>
+                            </div>
+                            <div class="video-card flex-fill" style="min-height: 180px;" data-aos="fade-down" data-video-title="Budapest Thermal Nights" data-video-desc="Illuminated Danube panoramas and historic bathhouses.">
+                                <img src="./accets/media/svg/video5.png.svg" alt="Budapest Reel" class="img-fluid">
+                                <div class="play-btn"><span class="material-symbols-outlined">play_arrow</span></div>
+                                <div class="video-overlay">
+                                    <h6 class="fw-bold mb-0">Budapest Thermal Nights</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex justify-content-center mt-4">
+                    <a href="./destinations.html" class="btn a-btn d-flex align-items-center gap-2"><span class="material-symbols-outlined">apps</span>Explore All Locations</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--*********************************************** question section *****************************************-->
+    <section id="question_section">
+        <div class="container">
+            <div class="title-section text-center" data-aos="fade-down">
+                <h2 data-i18n="sec_faq_title">Frequently Asked Questions</h2>
+                <h6>You need to come at least once in your life</h6>
+                <div class="d-flex justify-content-center">
+                    <div class="all-features d-flex gap-3 justify-content-center">
+                        <p class="d-flex align-items-center gap-2"><img src="./accets/media/svg/qus 1.svg" alt="qus 1" class="img-fluid">Tour Booking</p>
+                        <p class="d-flex align-items-center gap-2"><img src="./accets/media/svg/qus 2.svg" alt="qus 2" class="img-fluid">Activities</p>
+                        <p class="d-flex align-items-center gap-2"><img src="./accets/media/svg/qus 3.svg" alt="qus 3" class="img-fluid">Destinations</p>
+                        <p class="d-flex align-items-center gap-2"><img src="./accets/media/svg/qus 4.svg" alt="qus 4" class="img-fluid">Hotels Booking</p>
+                        <p class="d-flex align-items-center gap-2"><img src="./accets/media/svg/qus 5.svg" alt="qus 5" class="img-fluid">Rental Car</p>
+                        <p class="d-flex align-items-center gap-2"><img src="./accets/media/svg/qus 6.svg" alt="qus 6" class="img-fluid">Property</p>
+                        <p class="d-flex align-items-center gap-2"><img src="./accets/media/svg/qus 7.svg" alt="qus 7" class="img-fluid">Tickets Booking</p>
+                    </div>
+                </div>
+            </div>
+            <div class="question mt-4">
+                <div id="accordion">
+
+                    <div class="card qa-1 qus" data-aos="fade-left">
+                        <div class="card-header d-block d-sm-flex align-items-center w-100 head">
+                            <h2>01</h2>
+                            <div class="d-flex w-100 gap-3 gap-sm-0 align-items-center">
+                                <a class="collapsed  btn" data-bs-toggle="collapse" href="#collapseOne">
+                                    How do I make a reservation on your website
+                                </a>
+                                <div class="ms-auto ad">
+                                    <button class="btn add" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                        <span class="material-symbols-outlined">add</span>
+                                    </button>
+                                    <button class="btn close " type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                        <span class="material-symbols-outlined ">close</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="collapseOne" class="collapse show ans" data-bs-parent="#accordion">
+                            <div class="card-body">
+                                Simply choose your destination, travel dates, and number of guests in the search bar above. Browse curated tours, hotels, and flight deals, select your preferred package, and complete checkout in minutes with instant confirmation.
+                            </div>
+                        </div>
+                        </div>
+
+                        <div class="card qa-2 qus" data-aos="fade-right">
+                        <div class="card-header d-block d-sm-flex align-items-center w-100 head">
+                            <h2>02</h2>
+                            <div class="d-flex w-100 gap-3 gap-sm-0 align-items-center">
+                            <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseTwo">
+                                What documents do I need for my trip, and how do I obtain them?
+                            </a>
+                            <div class="d-flex ms-auto">
+                                <button class="btn add collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    <span class="material-symbols-outlined ">add</span>
+                                </button>
+                                <button class="btn close collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    <span class="material-symbols-outlined" >close</span>
+                                </button>
+                            </div>
+                            </div>
+                        </div>
+
+                        <div id="collapseTwo" class="collapse ans" data-bs-parent="#accordion">
+                            <div class="card-body">
+                            Please carry a valid government-issued photo ID or passport (with at least 6 months validity for international trips), your booking confirmation email, and any required travel visas or health certificates for your destination.
+                            </div>
+                        </div>
+                        </div>
+
+                        <div class="card qa-3 qus" data-aos="fade-left">
+                            <div class="card-header d-block d-sm-flex align-items-center w-100 head">
+                                <h2>03</h2>
+                                <div class="d-flex w-100 gap-3 gap-sm-0 align-items-center">
+                                    <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseThree">
+                                        In the event that I need to modify or cancel my reservation, what are the policies in place?
+                                    </a>
+                                    <div class="d-flex ms-auto">
+                                        <button class="btn add collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                            <span class="material-symbols-outlined ">add</span>
+                                        </button>
+                                        <button class="btn close collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                            <span class="material-symbols-outlined " >close</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        <div id="collapseThree" class="collapse ans" data-bs-parent="#accordion">
+                            <div class="card-body">
+                            Most tours and hotel bookings include free cancellation or rescheduling up to 48 hours before departure. For flight deals, flexible fare rules are clearly shown before checkout, and our 24/7 support team can assist with any changes.
+                            </div>
+                        </div>
+                        </div>
+
+                        <div class="card qa-4 qus" data-aos="fade-right">
+                            <div class="card-header d-block d-sm-flex align-items-center w-100 head">
+                                <h2>04</h2>
+                                <div class="d-flex w-100 gap-3 gap-sm-0 align-items-center">
+                                    <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseFour">
+                                        Can you specify the types of credit/debit cards or other online payment methods accepted?
+                                    </a>
+                                    <div class="d-flex ms-auto">
+                                        <button class="btn add collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                            <span class="material-symbols-outlined ">add</span>
+                                        </button>
+                                        <button class="btn close collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                            <span class="material-symbols-outlined " >close</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        <div id="collapseFour" class="collapse ans" data-bs-parent="#accordion">
+                            <div class="card-body">
+                            We accept all major credit and debit cards (Visa, Mastercard, American Express), as well as PayPal, Stripe, Skrill, Apple Pay, and Google Pay—all secured with 256-bit SSL encryption.
+                            </div>
+                        </div>
+                        </div>
+
+                        <div class="card qa-5 m-0 qus" data-aos="fade-left">
+                            <div class="card-header d-block d-sm-flex align-items-center w-100 head">
+                                <h2>05</h2>
+                                <div class="d-flex w-100 gap-3 gap-sm-0 align-items-center">
+                                    <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseFive">
+                                        What are the working hours, and what can I expect in terms of response times?
+                                    </a>
+                                    <div class="d-flex ms-auto">
+                                        <button class="btn add collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                                            <span class="material-symbols-outlined ">add</span>
+                                        </button>
+                                        <button class="btn close collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                                            <span class="material-symbols-outlined " >close</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        <div id="collapseFive" class="collapse ans" data-bs-parent="#accordion">
+                            <div class="card-body">
+                            Our local offices operate Monday through Saturday from 8:00 AM to 5:00 PM, while our online concierge and emergency travel support team is available 24/7 with an average response time under 15 minutes.
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <!--*********************************************** tips guides section *****************************************-->
+    <section id="tips_guides_section">
+        <div class="container">
+            <div class="title-section text-center text-sm-start d-block d-md-flex align-items-end justify-content-between" data-aos="fade-down">
+                <div>
+                    <h2 data-i18n="sec_blog_title">News, Tips & Guides</h2>
+                    <h6 class="m-sm-0">Favorite destinations based on customer reviews</h6>
+                </div>
+                <div class="d-flex justify-content-center mt-3 mt-md-0">
+                    <a href="#" class="btn a-btn d-flex justify-content-center align-items-center gap-2">View More 
+                        <span class="material-symbols-outlined">east</span></a>
+                </div>
+            </div>
+            <div class="tips-guides mt-4">
+                <div class="row g-3">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card option cultural" data-aos="zoom-out-right">
+                            <div class="image">
+                                <img src="./accets/media/svg/news1.png.svg" alt="news1" class="img-fluid">
+                                
+                            </div>
+                            <div class="card-body info">
+                                <div class="d-flex gap-2 gap-sm-3 card-text justify-content-center">
+                                    <p class="d-flex gap-1 align-items-center"><span class="material-symbols-outlined">calendar_month</span>
+                                        18 Sep 2024</p>
+                                    <p class="d-flex gap-1 align-items-center"><span class="material-symbols-outlined">schedule</span>
+                                        6 mins</p>
+                                    <p class="d-flex gap-1 align-items-center"><span class="material-symbols-outlined">sms</span>
+                                        38 comments</p>
+                                </div>
+                                <h5 class="card-title">Ultimate Travel Planning Guide: 10 Tips for a Seamless Journey</h5>
+                                <div class="d-flex align-items-center justify-content-between user">
+                                    <div class="d-flex  align-items-center gap-2">
+                                        <img src="./accets/media/svg/avatar.svg" alt="avatar" class="img-fluid">
+                                        <p class="m-0">Jimmy Dave</p>
+                                    </div>
+                                    <a href="#">Keep Reading</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card option travel" data-aos="zoom-in">
+                            <div class="image"><img src="./accets/media/svg/news2.png.svg" alt="news1" class="img-fluid"></div>
+                            <div class="card-body info">
+                                <div class="d-flex gap-2 gap-sm-3 card-text justify-content-center">
+                                    <p class="d-flex gap-1 align-items-center"><span class="material-symbols-outlined">calendar_month</span>
+                                        18 Sep 2024</p>
+                                    <p class="d-flex gap-1 align-items-center"><span class="material-symbols-outlined">schedule</span>
+                                        6 mins</p>
+                                    <p class="d-flex gap-1 align-items-center"><span class="material-symbols-outlined">sms</span>
+                                        38 comments</p>
+                                </div>
+                                <h5 class="card-title">Top 10 Travel Hacks for Budget-Conscious Adventurers</h5>
+                                <div class="d-flex align-items-center justify-content-between user">
+                                    <div class="d-flex  align-items-center gap-2">
+                                        <img src="./accets/media/svg/avatar.svg" alt="avatar" class="img-fluid">
+                                        <p class="m-0">Jimmy Dave</p>
+                                    </div>
+                                    <a href="#">Keep Reading</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card option discovery" data-aos="zoom-out-left">
+                            <div class="image"><img src="./accets/media/svg/news3.png.svg" alt="news1" class="img-fluid"></div>
+                            <div class="card-body info">
+                                <div class="d-flex gap-2 gap-sm-3 card-text justify-content-center">
+                                    <p class="d-flex gap-1 align-items-center"><span class="material-symbols-outlined">calendar_month</span>
+                                        18 Sep 2024</p>
+                                    <p class="d-flex gap-1 align-items-center"><span class="material-symbols-outlined">schedule</span>
+                                        6 mins</p>
+                                    <p class="d-flex gap-1 align-items-center"><span class="material-symbols-outlined">sms</span>
+                                        38 comments</p>
+                                </div>
+                                <h5 class="card-title">Discovering Hidden Gems: 10 Off-the-Beaten-Path Travel Tips</h5>
+                                <div class="d-flex align-items-center justify-content-between user">
+                                    <div class="d-flex  align-items-center gap-2">
+                                        <img src="./accets/media/svg/avatar.svg" alt="avatar" class="img-fluid">
+                                        <p class="m-0">Jimmy Dave</p>
+                                    </div>
+                                    <a href="#">Keep Reading</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--*********************************************** footer section *****************************************-->
+    <section id="footer">
+        <div class="container">
+            <footer>
+                <div class="row g-3">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="travila footer-part">
+                            <div class="title">
+                                <img src="./accets/media/svg/nav-logo.svg" alt="footer logo" class="img-fluid">
+                            </div>
+                            <div class="content">
+                                <p class="d-flex align-items-center gap-3">
+                                    <span><i class="fa fa-map-marker"></i></span>
+                                    4517 Washington Ave. Manchester, Kentucky 39495
+                                </p>
+                                <p class="d-flex align-items-center gap-3">
+                                    <span class="material-symbols-outlined dark">schedule</span>
+                                    Hours: 8:00 - 17:00, Mon - Sat
+                                </p>
+                                <p class="d-flex align-items-center gap-3">
+                                    <span><i class="fa fa-envelope mail"></i></span>
+                                    <a href="mailto:support@travila.com">support@travila.com</a>
+                                </p>    
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-4">
+                        <div class="services footer-part">
+                            <div class="title"><h6>Services</h6></div>
+                            <div class="content d-flex gap-4">
+                                <div class="d-block">
+                                    <a href="#recommended_section">Tour Guide</a>
+                                    <a href="#popular_section">Tour Booking</a>
+                                    <a href="#book_now_section">Hotel Booking</a>
+                                </div>
+                                <div class="d-block">
+                                    <a href="#flight_deals_section">Ticket Booking</a>
+                                    <a href="#book_now_section">Rental Services</a>
+                                    <a href="#destinations_section">Travel Planner</a>
+                                </div>
+                            </div>
+                        </div>  
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="subscribe footer-part">
+                            <div class="title"><h6>Subscribe For Newsletter</h6></div>
+                            <div class="content">
+                                <form id="newsletterForm" class="newsletter-form">
+                                    <div class="group d-flex align-items-center mb-2">
+                                        <div class="ok d-flex align-items-center">
+                                            <span><i class="fa fa-envelope-o"></i></span>
+                                            <input type="email" id="newsletterEmail" class="form-control" placeholder="Enter your email" required>
+                                        </div>
+                                        <button class="btn a-btn" type="submit">Subscribe</button>
+                                    </div>
+                                </form>
+                                <p><small>No ads. No trials. No commitments</small></p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="row g-3 mt-2">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="follow parts">
+                            <div class="title"><h6>Follow us</h6></div>
+                            <div class="d-flex gap-3 info">
+
+                                <a href="#" class="logo btn">
+                                    <img src="./accets/media/svg/insta 1.svg" alt="insta 1" class="img-fluid img-1">
+                                    <img src="./accets/media/svg/insta 2.svg" alt="insta 2" class="img-fluid img-2">
+                                </a>
+
+                                <a href="#" class="logo btn">
+                                    <img src="./accets/media/svg/fb 1.svg" alt="fb 1" class="img-fluid img-1">
+                                    <img src="./accets/media/svg/fb 2.svg" alt="fb 2" class="img-fluid img-2">
+                                </a>
+
+                                <a href="#" class="logo btn">
+                                    <img src="./accets/media/svg/x 1.svg" alt="x 1" class="img-fluid img-1">
+                                    <img src="./accets/media/svg/x 2.svg" alt="insta 2" class="img-fluid img-2">
+                                </a>
+                                
+                                <a href="#" class="logo btn">
+                                    <img src="./accets/media/svg/yt 1.svg" alt="yt 1" class="img-fluid img-1">
+                                    <img src="./accets/media/svg/yt 2.svg" alt="yt 2" class="img-fluid img-2">
+                                </a>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="parts help">
+                            <div class="title gap-2 d-flex align-items-center">
+                                <img src="./accets/media/svg/phone.svg.svg" alt="phone" class="img-fluid">
+                                <h6 class="m-0">Need help? Call us</h6>
+                            </div>
+                            <div class="info">
+                                <a href="https://wa.me/18002228888" target="_blank" rel="noopener" class="text-decoration-none"><h4>1-800-222-8888</h4></a>
+                            </div>
+                        </div>    
+                    </div>  
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="payment parts">
+                            <div class="title"><h6>Payments</h6></div>
+                            <div class="info d-flex gap-3 pay">
+                                <img src="./accets/media/svg/paypal.png.svg" alt="paypal" class="img-fluid">
+                                <img src="./accets/media/svg/stripe.png.svg" alt="stripe" class="img-fluid">
+                                <img src="./accets/media/svg/mastercard.png.svg" alt="mastercard" class="img-fluid">
+                                <img src="./accets/media/svg/skrill.png.svg" alt="skrill" class="img-fluid">
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="copy d-block gap-3 pt-3 mt-3 justify-content-between d-md-flex  border-top">
+                    <p class="order-1">© 2026 Travila Inc. All rights reserved.</p>
+                    <div class="order-2">
+                        <a href="#">Privacy policy</a>   
+                        <a href="#">Legal notice</a>
+                        <a href="#">Accessibility</a>
+                        <a href="#">Terms </a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </section>
+
+
+    <!--******************************* Sign In Modal ******************************-->
+    <div class="modal fade" id="signinModal" tabindex="-1" aria-labelledby="signinModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0 shadow-lg">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="modal-title fw-bold" id="signinModalLabel">Welcome back to Travila</h5>
+                    <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form id="signinForm">
+                        <div class="mb-3">
+                            <label for="signinEmail" class="form-label fw-semibold">Email address</label>
+                            <input type="email" class="form-control rounded-pill px-3 py-2" id="signinEmail" placeholder="you@example.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="signinPassword" class="form-label fw-semibold">Password</label>
+                            <input type="password" class="form-control rounded-pill px-3 py-2" id="signinPassword" placeholder="Enter your password" required>
+                        </div>
+                        <button type="submit" class="btn w-100 rounded-pill py-2 fw-bold" style="background-color: #FEFA17; color: #000;">Sign In</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--******************************* Toast Notification ******************************-->
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1080;">
+        <div id="travilaToast" class="toast align-items-center text-white bg-dark border-0 rounded-3 shadow" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body fw-medium" id="travilaToastBody">Action completed!</div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto shadow-none" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <!--******************************* Video Preview Modal ******************************-->
+    <div class="modal fade" id="videoModal" tabindex="-1" aria-labelledby="videoModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content bg-dark text-white rounded-4 border-0 shadow-lg overflow-hidden">
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title fw-bold" id="videoModalTitle">Destination Reel</h5>
+                    <button type="button" class="btn-close btn-close-white shadow-none" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4 text-center">
+                    <div class="ratio ratio-16x9 rounded-3 overflow-hidden bg-black d-flex align-items-center justify-content-center mb-3">
+                        <div class="d-flex flex-column align-items-center justify-content-center p-4">
+                            <span class="material-symbols-outlined text-warning" style="font-size: 64px;">slow_motion_video</span>
+                            <h4 class="mt-2 fw-bold" id="videoModalHeading">2026 Immersive Travel Preview</h4>
+                            <p class="text-white-50 mb-3" id="videoModalDesc">Experience curated journeys in 4K.</p>
+                            <a href="./destinations.html" class="btn a-btn">Explore Destination Guide</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--******************************* jquery & bootstrap js ******************************-->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    <!--******************************* slider, 3D earth, i18n & motion js ******************************-->
+    <script src="./accets/js/slick.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="./accets/js/data.js"></script>
+    <script src="./accets/js/i18n-currency.js"></script>
+    <script src="./accets/js/earth3d.js"></script>
+    <script src="./accets/js/motion.js"></script>
+
+    <script>
+        AOS.init({ once: true, duration: 750, easing: "ease-out-cubic" });
+
+        // Initialize Interactive 3D Earth
+        function updateEarthCard(city) {
+            document.getElementById("whereToInput").value = city.name + (city.country ? ", " + city.country : "");
+            document.getElementById("earthActiveCity").textContent = city.name;
+            document.getElementById("earthActiveCountry").textContent = city.country || "Featured";
+            var priceEl = document.getElementById("earthActivePrice");
+            priceEl.setAttribute("data-price-usd", city.price || 189);
+            priceEl.textContent = window.formatTravilaPrice ? window.formatTravilaPrice(city.price || 189) : ("$" + (city.price || 189));
+            document.getElementById("earthTravelLink").href = "./destination-detail.html?place=" + city.slug;
+            document.getElementById("earthBookLink").href = "./booking.html?place=" + city.slug;
+        }
+
+        if (window.initTravilaEarth) {
+            window.initTravilaEarth("earth3dContainer", function(city) {
+                updateEarthCard(city);
+                document.querySelectorAll("#quickDestChips .quick-dest-chip").forEach(function(c) {
+                    c.classList.toggle("active", c.dataset.slug === city.slug);
+                });
+                window.showTravilaToast("Flying to " + city.name + "!");
+            });
+        }
+
+        // Quick Destination Chips -> rotate 3D Earth & fill search
+        document.querySelectorAll("#quickDestChips .quick-dest-chip").forEach(function(chip) {
+            chip.addEventListener("click", function() {
+                document.querySelectorAll("#quickDestChips .quick-dest-chip").forEach(function(c) { c.classList.remove("active"); });
+                chip.classList.add("active");
+                if (window.focusTravilaEarthCity) {
+                    window.focusTravilaEarthCity(chip.dataset.slug);
+                }
+            });
+        });
+
+        // Hero search tabs
+        document.querySelectorAll("#heroTabs .a-btn").forEach(function(btn) {
+            btn.addEventListener("click", function() {
+                document.querySelectorAll("#heroTabs .a-btn").forEach(function(b) { b.classList.remove("active"); });
+                btn.classList.add("active");
+            });
+        });
+
+        // Hero search action -> smart destination matching
+        var heroSearchBtn = document.getElementById("heroSearchBtn");
+        if (heroSearchBtn) {
+            heroSearchBtn.addEventListener("click", function() {
+                var val = (document.getElementById("whereToInput").value || "").toLowerCase();
+                var matched = window.TRAVILA_DATA.destinations.find(function(d) {
+                    return val.indexOf(d.name.toLowerCase()) !== -1 || val.indexOf(d.slug) !== -1;
+                });
+                if (matched) {
+                    window.location.href = "./destination-detail.html?place=" + matched.slug;
+                } else {
+                    window.location.href = "./destinations.html";
+                }
+            });
+        }
+
+        // Destination filter pills
+        document.querySelectorAll("#destFilterBar .filter-pill").forEach(function(pill) {
+            pill.addEventListener("click", function() {
+                document.querySelectorAll("#destFilterBar .filter-pill").forEach(function(p) { p.classList.remove("active"); });
+                pill.classList.add("active");
+                var region = pill.dataset.region;
+                document.querySelectorAll("#homeDestinationsGrid .dest-item").forEach(function(card) {
+                    var show = region === "All" ||
+                        (region === "Top" && card.dataset.top === "true") ||
+                        card.dataset.region === region;
+                    card.style.display = show ? "" : "none";
+                });
+            });
+        });
+
+        // Video gallery modal
+        document.querySelectorAll("#video_gallery_section .video-card").forEach(function(card) {
+            card.addEventListener("click", function() {
+                document.getElementById("videoModalTitle").textContent = card.dataset.videoTitle || "Destination Reel";
+                document.getElementById("videoModalHeading").textContent = card.dataset.videoTitle || "2026 Travel Preview";
+                document.getElementById("videoModalDesc").textContent = card.dataset.videoDesc || "";
+                bootstrap.Modal.getOrCreateInstance(document.getElementById("videoModal")).show();
+            });
+        });
+
+        // Landmark Carousel Controls (zero jQuery dependency)
+        var landmarkTrack = document.getElementById("landmarkTrack");
+        var landmarkPrev = document.getElementById("landmarkPrev");
+        var landmarkNext = document.getElementById("landmarkNext");
+        if (landmarkTrack && landmarkPrev && landmarkNext) {
+            landmarkPrev.addEventListener("click", function() {
+                landmarkTrack.scrollBy({ left: -460, behavior: "smooth" });
+            });
+            landmarkNext.addEventListener("click", function() {
+                landmarkTrack.scrollBy({ left: 460, behavior: "smooth" });
+            });
+        }
+
+        // Slick Sliders (for Flight Deals)
+        $(document).ready(function() {
+            if ($.fn && $.fn.slick) {
+                $('#flightSlider').slick({
+                    dots: false,
+                    arrows: true,
+                    infinite: true,
+                    speed: 700,
+                    slidesToShow: 2,
+                    slidesToScroll: 1,
+                    autoplay: true,
+                    autoplaySpeed: 3000,
+                    responsive: [
+                        { breakpoint: 992, settings: { slidesToShow: 1, slidesToScroll: 1 } }
+                    ]
+                });
+            }
+        });
+    </script>
+    <script>
+        $(document).ready(function() {
+            $('#popularSlider').slick({
+                dots: false,
+                arrows: true,
+                infinite: true,
+                speed: 800,
+                slidesToShow: 7,
+                slidesToScroll: 1,
+                autoplay: true,
+                autoplaySpeed: 2500,
+                responsive: [
+                    {
+                        breakpoint: 1200,
+                        settings: {
+                            slidesToShow: 6,
+                            slidesToScroll: 1,
+                            infinite: true
+                        }
+                    },
+                    {
+                        breakpoint: 992,
+                        settings: {
+                            slidesToShow: 5,
+                            slidesToScroll: 1
+                        }
+                    },
+                    {
+                        breakpoint: 768,
+                        settings: {
+                            slidesToShow: 4,
+                            slidesToScroll: 1
+                        }
+                    },
+                    {
+                        breakpoint: 576,
+                        settings: {
+                            slidesToShow: 2,
+                            slidesToScroll: 1
+                        }
+                    }
+                ]
+            });
+
+            $('#flightSlider').slick({
+                dots: false,
+                arrows: true,
+                infinite: true,
+                speed: 800,
+                slidesToShow: 2,
+                slidesToScroll: 1,
+                autoplay: true,
+                autoplaySpeed: 3000,
+                responsive: [
+                    {
+                        breakpoint: 1200,
+                        settings: {
+                            slidesToShow: 2,
+                            slidesToScroll: 1,
+                            infinite: true
+                        }
+                    },
+                    {
+                        breakpoint: 992,
+                        settings: {
+                            slidesToShow: 1,
+                            slidesToScroll: 1
+                        }
+                    },
+                    {
+                        breakpoint: 768,
+                        settings: {
+                            slidesToShow: 1,
+                            slidesToScroll: 1
+                        }
+                    }
+                ]
+            });
+        });
+    </script>
+
+</body>
+</html>

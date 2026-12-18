@@ -1,0 +1,188 @@
+
+@media screen and (max-width: 992px) {
+    #hero_section{
+        padding-top: 90px;
+        padding-bottom: 48px;
+        .hero{
+            .hero-content{
+                .info{margin: 0;}
+            }
+        }
+    }
+    .earth-stage, #earth3dContainer{
+        min-height: 320px;
+        height: 320px;
+    }
+
+    #flight_deals_section{
+        .flight-deals{
+            .slick-next{ right: 42%;}
+        }
+    }
+
+    #book_now_section .book-now .features{margin-top: 0;}
+}
+
+
+@media screen and (max-width: 768px) {
+    .title-section h2{
+        &::before{margin-left: -35px;}
+        &::before, &::after{width: 30px;}
+    }
+    #statistics_section .statistics .stats .h2-45{ border: none; }
+
+    #flight_deals_section{
+        .flight-deals{
+            .offer{
+                .deal{
+                    justify-content: center;
+                    flex-wrap: wrap;
+                .image {
+                    width: 100%;
+                    img{
+                        width: 100% !important;
+                        height: 200px !important;
+                    } 
+                }
+                .info{
+                    margin: 0;
+                    border: none;
+                    width: 100%;
+                    padding: 18px;
+                    }
+                }
+            }
+        .slick-arrow{ top: 98%;}
+        .slick-prev{left: 42%;}
+        }
+    }
+    #statistics_section .statistics .stats h2{ border-right: none !important; }
+    #love_us_section .title-section h2{margin-left: 30px;}
+    #video_gallery_section .title-section h2{margin-left: 30px;}
+    #tips_guides_section .title-section h2{margin-left: 30px;}
+    #contact_section .contact .contact-details .title-section h2{margin-left: 30px;}
+}
+
+@media screen and (max-width: 576px) {
+
+    .title-section{
+        h2{
+            color: #000000;
+            font-weight: 800;
+            font-size: 22px;
+            &::before{width: 15px; margin-left: -20px;}
+            &::after{width: 15px;}
+        }
+        h6{
+            color: #737373;
+            font-size: 16px;
+            font-weight: 500;
+        }
+    }
+
+    #header .navbar .navbar-collapse.show{
+        background-color: rgba(255, 255, 255, 0.96);
+        backdrop-filter: blur(10px);
+        padding: 16px;
+        border-radius: 16px;
+        margin-top: 8px;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    #hero_section{
+        /* padding-top: 65px; */
+        .hero{
+            .hero-content{
+                padding: 0;
+                .info{
+                    margin: 0;
+                    h1{
+                        font-size: 30px;
+                    }
+                    p{font-size: 14px;}
+                    /* a img{max-width: 100px;} */
+                }
+                .details .search{ 
+                    padding: 10px;
+                    font-size: 14px;
+                    font-weight: 700;
+                    span{font-size: 16px;}
+                }
+            }
+        }
+    }
+    
+    #popular_section{
+        .popular{
+            .slick-prev{
+                left: 0;
+                z-index: 10;
+            }
+            .slick-next{
+                right: 0;
+                z-index: 10;
+            }
+        }
+    }
+
+    #recommended_section .recommended .journey .place-details h5{font-size: 16px;}
+
+    #statistics_section .statistics .stats h2{ border: none; font-size: 30px;}
+
+    #flight_deals_section{
+        .flight-deals{
+            .offer .deal .info{
+                h5{font-size: 18px; }
+                p{font-size: 14px;}
+            }
+            .slick-next{ right: 40%;}
+            .slick-prev{ left: 40%;}
+        }
+    }
+
+    #book_now_section .book-now .features .part h5{font-size: 18px;}
+
+    #love_us_section .love-us .info .option h5{font-size: 18px;}
+
+    #destinations_section{
+        .destination{
+            .option{
+                flex-wrap: wrap;
+                p small{font-size: 12px;}
+            }
+                .popular-places .part{
+                    h5{font-size: 18px;}
+                    a{
+                        p{font-size: 14px;}
+                        span{font-size: 18px; margin-top: 3px;}
+                    }
+                    .content .bottom-place{ 
+                        display: block !important; 
+                        a{margin-top: 5px; min-width: 30px; min-height: 30px;}
+                    }
+                }
+        }
+    }
+
+    #video_gallery_section .title-section h2{
+        &::before, &::after{top: 50%;}
+        /* &::after{right: 0;} */
+    }
+
+    #question_section .question .qus .head a{font-size: 16px; text-align: justify;}    
+    #question_section .question .qus .ans .card-body{font-size: 14px;}
+
+    #tips_guides_section .tips-guides .option .info h5{font-size: 16px;}
+    #tips_guides_section .tips-guides .option .info .card-text p{font-size: 12px;}
+
+/* $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$ contact us page %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% */
+    #hero_section1 .hero1{
+        margin-top: 40px;
+    }
+
+    #contact_section .contact .contact-details .title-section h2{margin-left: 20px;}
+}
+
+@media screen and (max-width: 328px) {
+    #question_section .title-section h2::after{ left: 240px; }
+}

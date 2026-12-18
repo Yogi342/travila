@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destination Guide — Travila</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link rel="stylesheet" href="./accets/css/style.css">
+    <link rel="stylesheet" href="./accets/css/recponcive.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <header id="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="./index.html"><img src="./accets/media/svg/nav-logo.svg" alt="Travila" class="img-fluid"></a>
+                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="material-symbols-outlined sopen">menu</span><span class="material-symbols-outlined sclose">close</span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="./index.html" data-i18n="nav_home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./about.html" data-i18n="nav_about">About</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="./destinations.html">Destinations</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./tours.html" data-i18n="nav_tours">Tours</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./blog.html" data-i18n="nav_blog">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./contact.html" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center nav-actions">
+                        <div class="dropdown">
+                            <a class="btn dropdown-toggle d-flex align-items-center gap-1" href="#" role="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                <span class="material-symbols-outlined">language</span><span class="lang-label">EN</span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="EN">English (EN)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="HI">हिन्दी (HI)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="ES">Español (ES)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="FR">Français (FR)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="DE">Deutsch (DE)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="JA">日本語 (JA)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="AR">العربية (AR)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="PT">Português (PT)</a></li>
+                            </ul>
+                        </div>
+                        <div class="dropdown">
+                            <a class="btn dropdown-toggle d-flex align-items-center gap-1" href="#" role="button" id="currencyDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                <span class="currency-label">USD</span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="currencyDropdown">
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="USD">USD ($)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="EUR">EUR (€)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="GBP">GBP (£)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="INR">INR (₹)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="JPY">JPY (¥)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="AED">AED (د.إ)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="CAD">CAD (C$)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="AUD">AUD (A$)</a></li>
+                            </ul>
+                        </div>
+                        <a href="./booking.html" class="nav-book-btn">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <a href="./destinations.html" class="text-decoration-none text-dark small fw-bold d-inline-flex align-items-center gap-1 mb-3">
+                        <span class="material-symbols-outlined" style="font-size:18px;">arrow_back</span> All Destinations
+                    </a>
+                    <div class="d-flex align-items-center gap-2 mb-2">
+                        <span class="badge bg-dark text-warning rounded-pill px-3 py-2 fw-bold" id="destCountry">Country</span>
+                        <span class="badge bg-white text-dark border rounded-pill px-3 py-2 fw-bold" id="destRating">★ 4.95</span>
+                    </div>
+                    <h1 id="destTitle">Destination</h1>
+                    <p class="lead text-secondary mt-2" id="destTagline"></p>
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+                        <a id="bookNowDetailBtn" href="./booking.html?place=venice" class="btn a-btn">Book This Destination</a>
+                        <a href="./contact.html" class="btn btn-outline-dark rounded-pill px-4 py-2 fw-bold">Ask a Concierge</a>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="glass-card overflow-hidden p-2">
+                        <img id="destHeroImg" src="./accets/media/svg/popular.png.svg" alt="Destination" class="w-100 rounded-4" style="height:340px;object-fit:cover;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-3 mb-5" data-aos="fade-up">
+                <div class="col-6 col-md-3">
+                    <div class="glass-card p-3 h-100">
+                        <small class="text-secondary fw-bold">BEST TIME TO VISIT</small>
+                        <p class="fw-bold mb-0 mt-1" id="factBestTime">-</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="glass-card p-3 h-100">
+                        <small class="text-secondary fw-bold">CURRENCY</small>
+                        <p class="fw-bold mb-0 mt-1" id="factCurrency">-</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="glass-card p-3 h-100">
+                        <small class="text-secondary fw-bold">LANGUAGE</small>
+                        <p class="fw-bold mb-0 mt-1" id="factLanguage">-</p>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="glass-card p-3 h-100">
+                        <small class="text-secondary fw-bold">CLIMATE</small>
+                        <p class="fw-bold mb-0 mt-1" id="factClimate">-</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="title-section">
+                        <span class="eyebrow">Insider Highlights</span>
+                        <h2>What You'll Experience</h2>
+                    </div>
+                    <ul class="list-group list-group-flush mt-3" id="destHighlights"></ul>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="title-section">
+                        <span class="eyebrow">Curated 3-Day Plan</span>
+                        <h2>Sample Itinerary</h2>
+                    </div>
+                    <div class="mt-4" id="destItinerary"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h3 class="fw-bold mb-0">More Destinations to Explore</h3>
+                <a href="./destinations.html" class="btn btn-outline-dark rounded-pill px-3 fw-bold">View All</a>
+            </div>
+            <div class="row g-3" id="otherDestinations"></div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="modal fade" id="bookModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0 shadow-lg">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold">Reserve Your Trip to <span id="modalDestName">Destination</span></h5>
+                    <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4 pt-0">
+                    <form id="destBookingForm">
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Full Name</label>
+                            <input type="text" class="form-control rounded-pill px-3" required placeholder="Alex Morgan">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Email</label>
+                            <input type="email" class="form-control rounded-pill px-3" required placeholder="alex@example.com">
+                        </div>
+                        <div class="row g-2 mb-3">
+                            <div class="col-6">
+                                <label class="form-label fw-semibold">Departure Date</label>
+                                <input type="date" class="form-control rounded-pill px-3" required value="2026-12-22">
+                            </div>
+                            <div class="col-6">
+                                <label class="form-label fw-semibold">Travelers</label>
+                                <select class="form-select rounded-pill px-3">
+                                    <option>2 Adults</option>
+                                    <option>1 Adult</option>
+                                    <option>4 Adults</option>
+                                    <option>Family (2+2)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn a-btn w-100 py-2">Request Instant Quote</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1080;">
+        <div id="travilaToast" class="toast align-items-center text-white bg-dark border-0 rounded-3 shadow" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body fw-medium" id="travilaToastBody">Done!</div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto shadow-none" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./accets/js/data.js"></script>
+    <script src="./accets/js/motion.js"></script>
+    <script>
+        AOS.init({ once: true, duration: 700 });
+        var params = new URLSearchParams(window.location.search);
+        var slug = (params.get("place") || "venice").toLowerCase();
+        var dest = window.TRAVILA_DATA.destinations.find(function(d) { return d.slug === slug; }) || window.TRAVILA_DATA.destinations[0];
+
+        document.title = dest.name + ", " + dest.country + " — Travila";
+        document.getElementById("destCountry").textContent = dest.country + " · " + dest.region;
+        document.getElementById("destRating").textContent = "★ " + dest.rating + " (" + dest.reviews + " reviews)";
+        document.getElementById("destTitle").textContent = dest.name;
+        document.getElementById("destTagline").textContent = dest.tagline;
+        document.getElementById("destHeroImg").src = dest.image;
+        document.getElementById("destHeroImg").alt = dest.name;
+        document.getElementById("modalDestName").textContent = dest.name;
+        var detailBookBtn = document.getElementById("bookNowDetailBtn");
+        if (detailBookBtn) detailBookBtn.href = "./booking.html?place=" + dest.slug;
+        document.getElementById("factBestTime").textContent = dest.bestTime;
+        document.getElementById("factCurrency").textContent = dest.currency;
+        document.getElementById("factLanguage").textContent = dest.language;
+        document.getElementById("factClimate").textContent = dest.climate;
+
+        document.getElementById("destHighlights").innerHTML = dest.highlights.map(function(h) {
+            return '<li class="list-group-item bg-transparent px-0 py-3 d-flex align-items-start gap-2">' +
+                '<span class="material-symbols-outlined text-success">check_circle</span>' +
+                '<span class="fw-medium">' + h + '</span>' +
+            '</li>';
+        }).join("");
+
+        document.getElementById("destItinerary").innerHTML = dest.itinerary.map(function(step) {
+            return '<div class="itinerary-step">' +
+                '<span class="badge bg-dark text-warning rounded-pill mb-1">' + step.day + '</span>' +
+                '<h5 class="fw-bold mb-1">' + step.title + '</h5>' +
+                '<p class="text-secondary mb-0">' + step.desc + '</p>' +
+            '</div>';
+        }).join("");
+
+        var others = window.TRAVILA_DATA.destinations.filter(function(d) { return d.slug !== dest.slug; }).slice(0, 4);
+        document.getElementById("otherDestinations").innerHTML = others.map(function(d) {
+            return '<div class="col-6 col-lg-3">' +
+                '<a href="./destination-detail.html?place=' + d.slug + '" class="text-decoration-none text-dark">' +
+                    '<div class="glass-card overflow-hidden h-100">' +
+                        '<img src="' + d.image + '" alt="' + d.name + '" class="w-100" style="height:150px;object-fit:cover;">' +
+                        '<div class="p-3">' +
+                            '<h6 class="fw-bold mb-1">' + d.name + '</h6>' +
+                            '<small class="text-secondary">' + d.toursCount + ' Tours · From $' + d.priceFrom + '</small>' +
+                        '</div>' +
+                    '</div>' +
+                '</a>' +
+            '</div>';
+        }).join("");
+
+        document.getElementById("destBookingForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            bootstrap.Modal.getInstance(document.getElementById("bookModal")).hide();
+            window.showTravilaToast("Trip inquiry for " + dest.name + " received! Our concierge will email you shortly.");
+            e.target.reset();
+        });
+    </script>
+</body>
+</html>

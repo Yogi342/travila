@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Destinations — Travila</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link rel="stylesheet" href="./accets/css/style.css">
+    <link rel="stylesheet" href="./accets/css/recponcive.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <header id="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="./index.html"><img src="./accets/media/svg/nav-logo.svg" alt="Travila" class="img-fluid"></a>
+                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="material-symbols-outlined sopen">menu</span><span class="material-symbols-outlined sclose">close</span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="./index.html" data-i18n="nav_home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./about.html" data-i18n="nav_about">About</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="./destinations.html">Destinations</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./tours.html" data-i18n="nav_tours">Tours</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./blog.html" data-i18n="nav_blog">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./contact.html" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center nav-actions">
+                        <div class="dropdown">
+                            <a class="btn dropdown-toggle d-flex align-items-center gap-1" href="#" role="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                <span class="material-symbols-outlined">language</span><span class="lang-label">EN</span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="EN">English (EN)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="HI">हिन्दी (HI)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="ES">Español (ES)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="FR">Français (FR)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="DE">Deutsch (DE)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="JA">日本語 (JA)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="AR">العربية (AR)</a></li>
+                                <li><a class="dropdown-item lang-option" href="#" data-lang="PT">Português (PT)</a></li>
+                            </ul>
+                        </div>
+                        <div class="dropdown">
+                            <a class="btn dropdown-toggle d-flex align-items-center gap-1" href="#" role="button" id="currencyDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                                <span class="currency-label">USD</span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="currencyDropdown">
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="USD">USD ($)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="EUR">EUR (€)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="GBP">GBP (£)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="INR">INR (₹)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="JPY">JPY (¥)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="AED">AED (د.إ)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="CAD">CAD (C$)</a></li>
+                                <li><a class="dropdown-item currency-option" href="#" data-currency="AUD">AUD (A$)</a></li>
+                            </ul>
+                        </div>
+                        <a href="./booking.html" class="nav-book-btn">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-7" data-aos="fade-right">
+                    <span class="badge bg-dark text-warning rounded-pill px-3 py-2 mb-3 fw-bold">2026 Global Collection</span>
+                    <h1>Discover Iconic Locations Worldwide</h1>
+                    <p class="lead text-secondary mt-3">Handpicked cities, private island escapes, and cultural capitals—each backed by local insiders and seamless itinerary planning.</p>
+                </div>
+                <div class="col-lg-5" data-aos="fade-left">
+                    <div class="glass-card p-3">
+                        <div class="input-group">
+                            <span class="input-group-text bg-transparent border-0"><span class="material-symbols-outlined">search</span></span>
+                            <input type="text" id="destSearchInput" class="form-control border-0 bg-transparent shadow-none" placeholder="Search Venice, Paris, London...">
+                        </div>
+                    </div>
+                    <div class="d-flex flex-wrap gap-2 mt-3" id="regionFilters">
+                        <button type="button" class="btn btn-dark rounded-pill px-3 py-1 fw-bold region-btn active" data-region="All">All</button>
+                        <button type="button" class="btn btn-outline-dark rounded-pill px-3 py-1 fw-bold region-btn" data-region="Europe">Europe</button>
+                        <button type="button" class="btn btn-outline-dark rounded-pill px-3 py-1 fw-bold region-btn" data-region="Americas">Americas</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4" id="destinationsContainer"></div>
+        </div>
+    </section>
+
+    <section id="footer">
+        <div class="container">
+            <footer>
+                <div class="copy d-block gap-3 pt-3 mt-3 justify-content-between d-md-flex border-top">
+                    <p>© 2026 Travila Inc. All rights reserved.</p>
+                    <div>
+                        <a href="./index.html">Home</a>
+                        <a href="./about.html">About</a>
+                        <a href="./tours.html">Tours</a>
+                        <a href="./contact.html">Contact</a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </section>
+
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1080;">
+        <div id="travilaToast" class="toast align-items-center text-white bg-dark border-0 rounded-3 shadow" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body fw-medium" id="travilaToastBody">Updated!</div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto shadow-none" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./accets/js/data.js"></script>
+    <script src="./accets/js/i18n-currency.js"></script>
+    <script src="./accets/js/motion.js"></script>
+    <script>
+        AOS.init({ once: true, duration: 700 });
+        var currentRegion = "All";
+        var currentQuery = "";
+
+        function renderDestinations() {
+            var list = window.TRAVILA_DATA.destinations.filter(function(d) {
+                var matchRegion = currentRegion === "All" || d.region === currentRegion;
+                var matchQuery = !currentQuery || (d.name + " " + d.country + " " + d.tagline).toLowerCase().includes(currentQuery);
+                return matchRegion && matchQuery;
+            });
+            var container = document.getElementById("destinationsContainer");
+            if (!list.length) {
+                container.innerHTML = '<div class="col-12 text-center py-5"><h4>No destinations matched your search.</h4></div>';
+                return;
+            }
+            container.innerHTML = list.map(function(d) {
+                return '<div class="col-12 col-sm-6 col-lg-3" data-aos="fade-up">' +
+                    '<div class="glass-card h-100 overflow-hidden d-flex flex-column">' +
+                        '<img src="' + d.image + '" alt="' + d.name + '" class="w-100" style="height:210px;object-fit:cover;">' +
+                        '<div class="p-3 d-flex flex-column flex-grow-1">' +
+                            '<div class="d-flex justify-content-between align-items-center mb-1">' +
+                                '<span class="badge bg-light text-dark border rounded-pill">' + d.country + '</span>' +
+                                '<span class="small fw-bold text-warning">★ ' + d.rating + '</span>' +
+                            '</div>' +
+                            '<h5 class="fw-bold mb-1">' + d.name + '</h5>' +
+                            '<p class="small text-secondary flex-grow-1">' + d.tagline + '</p>' +
+                            '<div class="d-flex justify-content-between align-items-center pt-2 border-top mt-2">' +
+                                '<span class="fw-bold" data-price-usd="' + d.priceFrom + '">From ' + (window.formatTravilaPrice ? window.formatTravilaPrice(d.priceFrom) : ('$' + d.priceFrom)) + '</span>' +
+                                '<a href="./destination-detail.html?place=' + d.slug + '" class="btn a-btn btn-sm py-1 px-3">Explore</a>' +
+                            '</div>' +
+                        '</div>' +
+                    '</div>' +
+                '</div>';
+            }).join("");
+        }
+
+        document.querySelectorAll(".region-btn").forEach(function(btn) {
+            btn.addEventListener("click", function() {
+                document.querySelectorAll(".region-btn").forEach(function(b) {
+                    b.classList.remove("active", "btn-dark");
+                    b.classList.add("btn-outline-dark");
+                });
+                btn.classList.add("active", "btn-dark");
+                btn.classList.remove("btn-outline-dark");
+                currentRegion = btn.dataset.region;
+                renderDestinations();
+            });
+        });
+
+        document.getElementById("destSearchInput").addEventListener("input", function(e) {
+            currentQuery = e.target.value.trim().toLowerCase();
+            renderDestinations();
+        });
+
+        renderDestinations();
+    </script>
+</body>
+</html>
